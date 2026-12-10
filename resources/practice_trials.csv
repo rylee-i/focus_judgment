@@ -1,0 +1,13 @@
+﻿Ver,ListNo,Blockcount,Trialcount,TrialInBlock,stimuNO,Group,VTone,OTone,Focus,Inton,Wav,StiDuration,CorrectKey,Answer,Cue,FocusAns,Scored,HalfSet,Subj,Verb,Obj,Sentence,RespImg,audio,audioPath
+0,0,0,1,0,18,S3,1,2,I,S,018_IFP_S3_T1T2_IS.wav,1713,1,1,Nat,主语,1,0,小吴,搬,床,小吴搬床。,resp_S3_T1T2.png,IFP/018_IFP_S3_T1T2_IS.wav,resources/audio/IFP/018_IFP_S3_T1T2_IS.wav
+0,0,0,2,0,61,S8,4,1,W,Q,061_IFP_S8_T4T1_WQ.wav,1268,4,4,Nat,整句,1,0,小马,种,花,小马种花？,resp_S8_T4T1.png,IFP/061_IFP_S8_T4T1_WQ.wav,resources/audio/IFP/061_IFP_S8_T4T1_WQ.wav
+0,0,0,3,0,52,S7,1,3,F,S,052_IFP_S7_T1T3_FS.wav,1733,3,3,Nat,宾语,1,0,小方,吃,饼,小方吃饼。,resp_S7_T1T3.png,IFP/052_IFP_S7_T1T3_FS.wav,resources/audio/IFP/052_IFP_S7_T1T3_FS.wav
+0,0,0,4,0,35,S5,3,1,M,S,035_IFP_S5_T3T1_MS.wav,1807,2,2,Nat,谓语,1,0,小杨,煮,虾,小杨煮虾。,resp_S5_T3T1.png,IFP/035_IFP_S5_T3T1_MS.wav,resources/audio/IFP/035_IFP_S5_T3T1_MS.wav
+0,0,0,5,0,48,S6,1,4,F,Q,048_IFP_S6_T1T4_FQ.wav,1910,3,3,Nat,宾语,1,0,小罗,切,蒜,小罗切蒜？,resp_S6_T1T4.png,IFP/048_IFP_S6_T1T4_FQ.wav,resources/audio/IFP/048_IFP_S6_T1T4_FQ.wav
+0,0,0,6,0,6,S1,3,1,I,Q,006_IFP_S1_T3T1_IQ.wav,1743,1,1,Nat,主语,1,0,小孙,养,猫,小孙养猫？,resp_S1_T3T1.png,IFP/006_IFP_S1_T3T1_IQ.wav,resources/audio/IFP/006_IFP_S1_T3T1_IQ.wav
+0,0,0,7,0,33,S5,3,1,W,S,033_IFP_S5_T3T1_WS.wav,1455,4,4,Nat,整句,1,0,小杨,煮,虾,小杨煮虾。,resp_S5_T3T1.png,IFP/033_IFP_S5_T3T1_WS.wav,resources/audio/IFP/033_IFP_S5_T3T1_WS.wav
+0,0,0,8,0,55,S7,1,3,M,Q,055_IFP_S7_T1T3_MQ.wav,1964,2,2,Nat,谓语,1,0,小方,吃,饼,小方吃饼？,resp_S7_T1T3.png,IFP/055_IFP_S7_T1T3_MQ.wav,resources/audio/IFP/055_IFP_S7_T1T3_MQ.wav
+0,0,0,9,0,13,S2,2,2,W,Q,013_IFP_S2_T2T2_WQ.wav,1650,4,4,Nat,整句,1,0,小陈,砸,墙,小陈砸墙？,resp_S2_T2T2.png,IFP/013_IFP_S2_T2T2_WQ.wav,resources/audio/IFP/013_IFP_S2_T2T2_WQ.wav
+0,0,0,10,0,4,S1,3,1,F,S,004_IFP_S1_T3T1_FS.wav,1729,3,3,Nat,宾语,1,0,小孙,养,猫,小孙养猫。,resp_S1_T3T1.png,IFP/004_IFP_S1_T3T1_FS.wav,resources/audio/IFP/004_IFP_S1_T3T1_FS.wav
+0,0,0,11,0,15,S2,2,2,M,Q,015_IFP_S2_T2T2_MQ.wav,2150,2,2,Nat,谓语,1,0,小陈,砸,墙,小陈砸墙？,resp_S2_T2T2.png,IFP/015_IFP_S2_T2T2_MQ.wav,resources/audio/IFP/015_IFP_S2_T2T2_MQ.wav
+0,0,0,12,0,42,S6,1,4,I,S,042_IFP_S6_T1T4_IS.wav,1521,1,1,Nat,主语,1,0,小罗,切,蒜,小罗切蒜。,resp_S6_T1T4.png,IFP/042_IFP_S6_T1T4_IS.wav,resources/audio/IFP/042_IFP_S6_T1T4_IS.wav

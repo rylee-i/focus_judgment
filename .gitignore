@@ -1,0 +1,53 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Backup files
+*.bak
+~$*.xls*
+~$*.doc*
+~$*.ppt*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual Environment files
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# OS generated files
+.DS_Store
+.directory
+.gdb_history
+ehthumbs.db
+Icon?
+*.orig
+old
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# html 导出时的临时副本（站点实际用的是根目录 lib/，必须随仓库提交）
+/html/lib/
+
+# 被试数据不外传
+/data/
+
+# 本地备份文件
+index_psychopy原版备份.html
+
+
+# Builder 旧版脚本与引擎（线上已停用，不发布）
+/lib/
+/tone_judgment_online.js

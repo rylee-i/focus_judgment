@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>焦点判断</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; background:#ffffff; overflow:hidden;
+               font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC","Hiragino Sans GB",sans-serif;
+               -webkit-user-select:none; user-select:none; }
+  #stage { position:fixed; inset:0; width:100%; height:100%; display:block; background:#fff; }
+  #panel { position:fixed; inset:0; background:#f7f7f7; display:flex; align-items:center; justify-content:center; z-index:10; }
+  .card { width:540px; max-width:92vw; background:#fff; border:1px solid #e2e2e2; border-radius:14px;
+          padding:28px 34px 26px; box-shadow:0 8px 30px rgba(0,0,0,.08); }
+  .card h1 { margin:0 0 6px; font-size:22px; font-weight:600; }
+  .card p.sub { margin:0 0 20px; font-size:13px; color:#777; line-height:1.6; }
+  .row { display:flex; align-items:center; margin-bottom:14px; }
+  .row label { width:96px; font-size:14px; color:#333; }
+  .row input { flex:1; height:36px; padding:0 10px; font-size:15px; border:1px solid #ccc; border-radius:8px; outline:none; }
+  .row input:focus { border-color:#4a90e2; }
+  .consent { margin:16px 0 18px; font-size:12.5px; line-height:1.75; color:#8a8a8a; }
+  .hint { font-size:12px; color:#999; margin:-6px 0 16px 96px; }
+  button.main { width:100%; height:44px; border:0; border-radius:10px; background:#2f6fed; color:#fff;
+                font-size:16px; letter-spacing:1px; cursor:pointer; }
+  button.main:disabled { background:#b9c6e0; cursor:default; }
+  button.ghost { margin-top:12px; width:100%; height:40px; border:1px solid #bbb; border-radius:10px;
+                 background:#fff; font-size:14px; color:#333; cursor:pointer; }
+  #msg { margin-top:12px; font-size:13px; color:#c0392b; min-height:18px; line-height:1.5; }
+  #prog { margin-top:10px; font-size:13px; color:#555; min-height:18px; }
+  .bar { height:6px; background:#e8e8e8; border-radius:4px; overflow:hidden; margin-top:8px; }
+  .bar > i { display:block; height:100%; width:0; background:#2f6fed; transition:width .2s; }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+
+<div id="panel">
+  <div class="card">
+    <h1>焦点判断</h1>
+    <p class="sub">请佩戴耳机，在安静环境中完成；实验全程约 50–60 分钟，中途会安排休息。<br>
+       进入实验后请勿切换窗口或刷新页面。</p>
+    <div class="row"><label>被试编号</label><input id="pid" type="text" autocomplete="off"></div>
+    <div class="row"><label>姓名缩写</label><input id="initials" type="text" autocomplete="off"></div>
+    <p class="consent">本实验为简单的感知实验，只收集按键反应数据，不涉及任何个人隐私信息。
+       点击「开始实验」即表示您已了解实验内容并同意参与。</p>
+    <button class="main" id="startBtn">开始实验</button>
+    <div id="msg"></div>
+    <div id="prog"></div>
+    <div class="bar" id="barWrap" style="display:none"><i id="bar"></i></div>
+  </div>
+</div>
+
+<script>
+"use strict";
+
+/* ============================ 配置 ============================ */
+const CFG = {
+  pause_after_audio: 0.300,   // 句子结束后 0.3 s 空白
+  fixation:          0.500,   // "+" 注视点
+  resp_window:       3.000,   // 反应屏呈现窗口（按键即结束）
+  iti:               0.650,   // 试次间空白
+  fb_duration:       2.000,   // 练习反馈屏
+  beep_buffer:       0.000,
+  blocks_per_part:   1,
+  trials_per_block:  128,
+  n_practice:        12,
+  max_practice_attempts: 3,
+  audio_prefetch:    4        // 提前解码的后面试次数
+};
+
+/* 数据文件列（仿 E-Prime 的 Subject/Block/Trial/Resp/RT/Correct 风格，不含任何材料内容） */
+const COLS = ["Subject","Initials","Session","Date","Time","ListNo",
+  "Phase","Part","Block","Trial","TrialInBlock","AudioFile","RespImg","Condition",
+  "CorrectResp","Resp","Correct","RT",
+  "TrialOnset","StimOnset","TrialDur",
+  "Feedback","FrameRate","WinSize","AbsTime"];
+
+const RESP_KEYS = ["1","2","3","4"];
+const RES = "resources/";
+
+/* 数据自动上传（可选）。填了 url 就会在实验结束时把 CSV 上传到飞书多维表格；
+   留空则只走“被试点按钮保存”的老流程。详见 说明.md「数据自动上传」一节。 */
+const UPLOAD = {
+  url: "",       // 例如 "https://tone-judge-upload.xxx.workers.dev"
+  token: ""      // 与 Worker 里的 SHARED_TOKEN 保持一致，可留空
+};
+
+/* 调试开关（正式实验不会带这些参数）：?maxTrials=3 只跑前 n 个正式试次；
+   ?perPart=4 改休息间隔；?auto=1 自动按键（自检用） */
+const QS = new URLSearchParams(location.search);
+const DBG = {
+  maxTrials: QS.has("maxTrials") ? parseInt(QS.get("maxTrials"), 10) : null,
+  perPart: QS.has("perPart") ? parseInt(QS.get("perPart"), 10) : null,
+  auto: QS.get("auto") === "1",
+  skipPractice: QS.get("noPrac") === "1",
+  dump: QS.get("dump") === "1"
+};
+
+/* ============================ 画布 ============================ */
+const canvas = document.getElementById("stage");
+const g = canvas.getContext("2d");
+let W = 0, H = 0, DPR = 1;
+
+function resize() {
+  DPR = Math.min(window.devicePixelRatio || 1, 2);
+  W = canvas.clientWidth; H = canvas.clientHeight;
+  canvas.width = Math.round(W * DPR);
+  canvas.height = Math.round(H * DPR);
+  g.setTransform(DPR, 0, 0, DPR, 0, 0);
+  g.fillStyle = "#fff";
+  g.fillRect(0, 0, W, H);
+}
+window.addEventListener("resize", resize);
+
+function clearScreen() { g.fillStyle = "#fff"; g.fillRect(0, 0, W, H); }
+
+function drawImageContain(img) {
+  clearScreen();
+  if (!img || !img.width) return;
+  const s = Math.min(W / img.width, H / img.height);
+  const w = img.width * s, h = img.height * s;
+  g.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+}
+
+function drawTextLines(lines, opt) {
+  opt = opt || {};
+  const size = opt.size || Math.max(18, Math.round(Math.min(W, H) * 0.042));
+  const lh = size * 1.55;
+  g.fillStyle = "#000";
+  g.textAlign = "center";
+  g.textBaseline = "middle";
+  g.font = size + 'px "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif';
+  const cx = W / 2;
+  const cy = (opt.y != null ? opt.y : H / 2) - (lines.length - 1) * lh / 2;
+  lines.forEach((t, i) => g.fillText(t, cx, cy + i * lh));
+}
+
+/* 帧推进：优先用 rAF；若 rAF 被节流（<20fps），用短定时器兜底，保证时序不被浏览器拖住 */
+function nextFrame() {
+  return new Promise(resolve => {
+    let done = false;
+    const finish = t => { if (done) return; done = true; resolve(t === undefined ? performance.now() : t); };
+    requestAnimationFrame(finish);
+    setTimeout(() => finish(performance.now()), 8);
+  });
+}
+
+/* ============================ 按键 ============================ */
+let keyQueue = [];
+window.addEventListener("keydown", ev => {
+  if (ev.key === " " || ev.key === "Tab") ev.preventDefault();
+  keyQueue.push({ key: ev.key, t: performance.now() });
+});
+window.addEventListener("keyup", ev => {
+  if (ev.key === " ") ev.preventDefault();
+});
+window.addEventListener("contextmenu", ev => ev.preventDefault());
+
+function normKey(k) {
+  if (k === " ") return "Space";
+  if (k === "Enter" || k === "Return") return "Enter";
+  return k;
+}
+
+/** 呈现 draw 画面直到超时或被接受键打断。返回 {key, rt, abort} */
+async function waitKey(accept, draw, timeoutSec) {
+  accept = accept.map(normKey);
+  keyQueue.length = 0;
+  let onset = null;
+  let autoDone = false;
+  while (true) {
+    if (draw) draw(); else clearScreen();
+    if (onset === null) {
+      onset = performance.now();
+      if (DBG.auto && !autoDone) {
+        autoDone = true;
+        const k = accept.includes("1") ? "1" : accept[0];
+        const delay = /^[1-4]$/.test(k) ? 400 : 150;
+        setTimeout(() => keyQueue.push({ key: k, t: performance.now() }), delay);
+      }
+    }
+    await nextFrame();
+    while (keyQueue.length) {
+      const ev = keyQueue.shift();
+      const k = normKey(ev.key);
+      if (k === "Escape") return { key: "Escape", rt: null, abort: true };
+      if (accept.includes(k)) return { key: k, rt: (ev.t - onset) / 1000, abort: false };
+    }
+    if (timeoutSec != null && (performance.now() - onset) / 1000 >= timeoutSec) {
+      return { key: null, rt: null, abort: false };
+    }
+  }
+}
+
+/** 呈现固定时长（秒）的空白/画面，返回该段起始的 performance.now() */
+async function hold(sec, draw) {
+  if (draw) draw(); else clearScreen();
+  const t0 = performance.now();
+  if (sec <= 0) return t0;
+  while (true) {
+    await nextFrame();
+    if ((performance.now() - t0) / 1000 >= sec) break;
+    if (draw) draw(); else clearScreen();
+  }
+  return t0;
+}
+
+/* ============================ 音频 ============================ */
+let actx = null;
+const bufCache = new Map();     // url -> Promise<AudioBuffer>
+let beepBuffer = null;
+
+function initAudioCtx() {
+  if (actx) return actx;
+  actx = new (window.AudioContext || window.webkitAudioContext)();
+  return actx;
+}
+
+async function decodeUrl(url) {
+  const resp = await fetch(url, { cache: "force-cache" });
+  if (!resp.ok) throw new Error("加载音频失败：" + url + " (" + resp.status + ")");
+  const ab = await resp.arrayBuffer();
+  return await actx.decodeAudioData(ab);
+}
+
+function getBuffer(url) {
+  if (!bufCache.has(url)) bufCache.set(url, decodeUrl(url));
+  return bufCache.get(url);
+}
+
+function pruneCache(keepUrls) {
+  const keep = new Set(keepUrls);
+  for (const k of Array.from(bufCache.keys())) {
+    if (!keep.has(k) && bufCache.size > 24) bufCache.delete(k);
+  }
+}
+
+/** 立即播放，返回 {source, ctxStart} */
+function playBuffer(buf, leadSec) {
+  const src = actx.createBufferSource();
+  src.buffer = buf;
+  const gain = actx.createGain();
+  gain.gain.value = 1.0;
+  src.connect(gain).connect(actx.destination);
+  const t = actx.currentTime + (leadSec || 0.02);
+  src.start(t);
+  return { source: src, ctxStart: t };
+}
+
+/* ============================ CSV ============================ */
+function parseCSV(text) {
+  if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+  const rows = [];
+  let row = [], field = "", inQ = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (inQ) {
+      if (c === '"') {
+        if (text[i + 1] === '"') { field += '"'; i++; }
+        else inQ = false;
+      } else field += c;
+    } else {
+      if (c === '"') inQ = true;
+      else if (c === ",") { row.push(field); field = ""; }
+      else if (c === "\n") { row.push(field); field = ""; rows.push(row); row = []; }
+      else if (c === "\r") { /* skip */ }
+      else field += c;
+    }
+  }
+  if (field.length || row.length) { row.push(field); rows.push(row); }
+  const head = rows.shift();
+  if (!head) return [];
+  return rows.filter(r => r.length > 1).map(r => {
+    const o = {};
+    head.forEach((h, i) => { o[h.trim()] = (r[i] === undefined ? "" : r[i]); });
+    return o;
+  });
+}
+
+function csvEscape(v) {
+  const s = (v === null || v === undefined) ? "" : String(v);
+  return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+
+async function fetchCSV(name) {
+  const resp = await fetch(RES + name, { cache: "force-cache" });
+  if (!resp.ok) throw new Error("加载失败：" + name + " (" + resp.status + ")");
+  return parseCSV(await resp.text());
+}
+
+/* ============================ 图片 ============================ */
+const IMG_NAMES = ["5_Pra_end.png", "6_Exp.png", "7_break.png", "8_end.png"];
+const INSTRUCTION_IMG = "img/instruction_focus.png";
+const IMAGES = {};
+const IMG_CACHE = {};   // 反应屏图片按需加载并缓存（每试次一张）
+const IMG_PENDING = {};
+
+function loadImage(src) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => resolve(img);
+    img.onerror = () => reject(new Error("图片加载失败：" + src));
+    img.src = src;
+  });
+}
+
+function getImage(rel) {
+  if (IMG_CACHE[rel]) return Promise.resolve(IMG_CACHE[rel]);
+  if (IMG_PENDING[rel]) return IMG_PENDING[rel];
+  IMG_PENDING[rel] = loadImage(RES + "img/" + rel).then(img => {
+    IMG_CACHE[rel] = img; delete IMG_PENDING[rel]; return img;
+  });
+  return IMG_PENDING[rel];
+}
+
+/* ============================ 数据 ============================ */
+const DATA = { rows: [], meta: {}, aborted: false, filename: "" };
+
+function buildCSV() {
+  const lines = [COLS.join(",")];
+  for (const r of DATA.rows) lines.push(COLS.map(c => csvEscape(r[c])).join(","));
+  return "\ufeff" + lines.join("\r\n") + "\r\n";
+}
+
+function downloadCSV() {
+  if (DBG.dump) console.log("CSVDUMP|" + DATA.filename + "|" + buildCSV());
+  const blob = new Blob([buildCSV()], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = DATA.filename || "focusjudge.csv";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 2000);
+  markBackupDone();
+}
+
+/* 本地兜底：数据同时写一份到 localStorage，浏览器崩了/关早了还能救回来 */
+const LS_KEY = "fj_pending_v1";
+function saveLocalBackup() {
+  try {
+    localStorage.setItem(LS_KEY, JSON.stringify({ filename: DATA.filename, csv: buildCSV(), at: Date.now(), done: false }));
+  } catch (e) {}
+}
+/* 下载成功后不清备份，只标记“已存过”，24 小时内还能补下载 */
+function markBackupDone() {
+  try {
+    const s = localStorage.getItem(LS_KEY);
+    if (!s) return;
+    const o = JSON.parse(s);
+    o.done = true; o.doneAt = Date.now();
+    localStorage.setItem(LS_KEY, JSON.stringify(o));
+  } catch (e) {}
+}
+function readLocalBackup() {
+  try {
+    const s = localStorage.getItem(LS_KEY);
+    if (!s) return null;
+    const o = JSON.parse(s);
+    return (o && o.csv) ? o : null;
+  } catch (e) { return null; }
+}
+function clearLocalBackup() {
+  try { localStorage.removeItem(LS_KEY); } catch (e) {}
+}
+function downloadBackup(o) {
+  const blob = new Blob([o.csv], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = o.filename || "focusjudge_backup.csv";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 2000);
+  markBackupDone();
+}
+
+/* ============================ 工具 ============================ */
+const pad2 = n => String(n).padStart(2, "0");
+function stamp() {
+  const d = new Date();
+  return {
+    date: d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()),
+    time: pad2(d.getHours()) + ":" + pad2(d.getMinutes()) + ":" + pad2(d.getSeconds()),
+    file: d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + "_" +
+          pad2(d.getHours()) + pad2(d.getMinutes()) + pad2(d.getSeconds())
+  };
+}
+const round = (v, n) => (v === null || v === undefined || isNaN(v)) ? "" : Number(v.toFixed(n));
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function assignVersion(pid, forced) {
+  // assignment.csv：Ver 按编号循环（1,2,3,4…，32 人一循环）
+  const n = parseInt(String(pid).replace(/[^0-9]/g, ""), 10);
+  const table = DATA.assignment || [];
+  let ver = 1;
+  if (table.length) {
+    const idx = isNaN(n) ? 0 : ((Math.max(n, 1) - 1) % table.length);
+    ver = parseInt(table[idx].Ver, 10) || 1;
+  } else {
+    ver = isNaN(n) ? 1 : (n - 1) % 4 + 1;
+  }
+  if (forced) {
+    const d = String(forced).replace(/[^0-9]/g, "");
+    if (["1","2","3","4"].includes(d)) ver = parseInt(d, 10);
+  }
+  return ver;
+}
+
+function instructionName(pid) {
+  const n = parseInt(String(pid).replace(/[^0-9]/g, ""), 10);
+  const table = DATA.assignment || [];
+  if (table.length) {
+    const idx = isNaN(n) ? 0 : ((Math.max(n, 1) - 1) % table.length);
+    return table[idx].Instruction || "instruction_focus.png";
+  }
+  return "instruction_focus.png";
+}
+
+/* ============================ 主流程 ============================ */
+const S = {
+  pid: "", initials: "", session: "001", listNo: 1, listName: "list1",
+  startedAt: "", endedAt: "",
+  trialRows: [], practiceRows: [], allTrials: [],
+  clock0: 0, t0: 0, frameRate: 0
+};
+window.__FJ = { DATA: DATA, S: S, CFG: CFG };   // 便于排查（正式实验不受影响）
+
+/** abs() 返回相对实验开始的秒数（对应 E-Prime 的 OnsetTime 口径） */
+function absSec() { return (performance.now() - S.clock0) / 1000; }
+
+function logTrial(obj) {
+  const now = stamp();
+  const row = {
+    Subject: S.pid, Initials: S.initials, Session: S.session,
+    Date: now.date, Time: now.time, ListNo: S.listNo,
+    FrameRate: S.frameRate, WinSize: W + "x" + H,
+    AbsTime: round(Date.now() / 1000, 3)
+  };
+  Object.assign(row, obj);
+  DATA.rows.push(row);
+  if (DATA.rows.length % 20 === 0) saveLocalBackup();
+}
+
+async function ensureBuffers(rows, fromIdx) {
+  const urls = [];
+  for (let i = fromIdx; i < Math.min(rows.length, fromIdx + CFG.audio_prefetch); i++) {
+    urls.push(rows[i].audioPath);
+  }
+  await Promise.all(urls.map(u => getBuffer(u).catch(() => null)));
+  pruneCache(urls.concat(["resources/Beep.wav"]));
+}
+
+/**
+ * 单试次。返回 false 表示被试中途退出。
+ */
+async function runTrial(row, phase, idx, block, tib, part) {
+  // 音频缓冲（若尚未解码好则先等它）
+  let buf = null;
+  try { buf = await getBuffer(row.audioPath); } catch (e) { buf = null; }
+  if (DATA.aborted) return false;
+
+  S.t0 = performance.now();
+  const tTrialOnset = absSec();
+  keyQueue.length = 0;
+
+  // 1) 哔声
+  if (beepBuffer) {
+    playBuffer(beepBuffer, 0.02);
+    await hold(beepBuffer.duration + CFG.beep_buffer, null);
+  } else {
+    await hold(0.1, null);
+  }
+  if (DATA.aborted) return false;
+
+  // 2) 句子音频
+  const audioDur = buf ? buf.duration : (parseFloat(row.StiDuration) || 0) / 1000;
+  if (buf) playBuffer(buf, 0.02);
+  await hold(audioDur, null);
+  if (DATA.aborted) return false;
+
+  // 3) 句后 1 s 空白
+  await hold(CFG.pause_after_audio, null);
+  if (DATA.aborted) return false;
+
+  // 4) "+" 注视点 0.5 s
+  await hold(CFG.fixation, () => {
+    clearScreen();
+    const s = Math.max(38, Math.round(H * 0.09));
+    g.fillStyle = "#000";
+    g.textAlign = "center"; g.textBaseline = "middle";
+    g.font = s + 'px "Microsoft YaHei",Arial,sans-serif';
+    g.fillText("+", W / 2, H / 2);
+  });
+  if (DATA.aborted) return false;
+
+  // 5) 反应屏（每试次一张，从左到右：主语 动词 宾语 整句），≤3 s，按键即结束
+  const tStimOnset = absSec();
+  let respStim = null;
+  try { respStim = await getImage(row.RespImg); } catch (e) { respStim = null; }
+  const res = await waitKey(RESP_KEYS, () => drawImageContain(respStim), CFG.resp_window);
+  if (res.abort) { DATA.aborted = true; return false; }
+
+  const respKey = res.key || "";
+  const rt = res.rt;
+  const resp = /^[1-4]$/.test(respKey) ? respKey : "";
+  const correctKey = String(row.CorrectKey || "").trim();
+  const acc = (resp && resp === correctKey) ? 1 : 0;
+
+  // 6) 练习反馈：正确 / 错误（或未作答），正确答案是X
+  let feedback = "";
+  if (phase === "practice") {
+    const ansWord = { "1": row.Subj || "主语", "2": row.Verb || "谓语", "3": row.Obj || "宾语", "4": "整句" }[correctKey] || "";
+    feedback = acc === 1 ? "正确" : ((resp ? "错误" : "未作答") + "，正确答案是" + ansWord);
+    await hold(CFG.fb_duration, () => {
+      clearScreen();
+      drawTextLines([feedback]);
+    });
+    if (DATA.aborted) return false;
+  }
+
+  // 7) 试次间空白
+  await hold(CFG.iti, null);
+  if (DATA.aborted) return false;
+  const tTrialEnd = absSec();
+
+  // 条件编码：只用设计因素（焦点/语调/本调+目标调），不含句子等材料内容
+  const condParts = [];
+  if (row.Focus) condParts.push(row.Focus);
+  if (row.Inton) condParts.push(row.Inton);
+  if (row.VTone || row.OTone) condParts.push(String(row.VTone || "") + String(row.OTone || ""));
+  const condition = condParts.join("-");
+
+  logTrial({
+    Phase: phase,
+    Part: phase === "exp" ? part : "",
+    Block: phase === "exp" ? block : "",
+    Trial: idx + 1,
+    TrialInBlock: phase === "exp" ? tib : "",
+    AudioFile: row.Wav || (String(row.audioPath || "").split("/").pop()),
+    RespImg: row.RespImg || "",
+    Condition: condition,
+    CorrectResp: correctKey,
+    Resp: resp,
+    Correct: acc,
+    RT: rt === null ? "" : round(rt * 1000, 1),
+    TrialOnset: round(tTrialOnset, 3),
+    StimOnset: round(tStimOnset, 3),
+    TrialDur: round(tTrialEnd - tTrialOnset, 3),
+    Feedback: feedback
+  });
+  return true;
+}
+
+function trialCount() {
+  return DATA.rows.filter(r => r.Phase === "exp").length;
+}
+
+/** 上传到飞书多维表格（经 Cloudflare Worker 中转）。返回 Promise，失败会 throw */
+async function uploadData() {
+  const payload = {
+    token: UPLOAD.token,
+    pid: S.pid,
+    initials: S.initials,
+    listName: S.listName,
+    nTrials: trialCount(),
+    startedAt: S.startedAt,
+    endedAt: S.endedAt,
+    filename: DATA.filename,
+    csv: buildCSV()
+  };
+  const resp = await fetch(UPLOAD.url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  });
+  let j = null;
+  try { j = await resp.json(); } catch (e) {}
+  if (!resp.ok || !j || !j.ok) {
+    throw new Error((j && j.error) || ("HTTP " + resp.status));
+  }
+  return j;
+}
+
+function showEndPanel(aborted) {
+  const panel = document.getElementById("panel");
+  panel.style.display = "flex";
+  document.body.style.cursor = "default";
+  saveLocalBackup();
+  if (!S.endedAt) { const te = stamp(); S.endedAt = te.date + " " + te.time; }
+  const n = trialCount();
+  const auto = !!UPLOAD.url;
+
+  panel.innerHTML =
+    '<div class="card">' +
+      '<h1>' + (aborted ? "实验已中断" : "实验完成，谢谢参与！") + '</h1>' +
+      '<p class="sub">已完成正式试次 <b>' + n + '</b> 个。' +
+      (auto
+        ? '<br><span id="upStatus">正在把数据上传给主试…</span>'
+        : '<br>请点击下面的按钮保存数据文件，并把它发送给主试。' +
+          '<br>（浏览器会把它存到「下载」文件夹，若弹出保存窗口请直接保存。）') +
+      '</p>' +
+      '<button class="main" id="dlBtn">' + (auto ? "自己再保存一份" : "保存我的数据文件") + '</button>' +
+      '<button class="ghost" id="copyBtn">下载没反应？点这里复制数据</button>' +
+      '<div id="msg" style="color:#2e7d32"></div>' +
+    '</div>';
+
+  document.getElementById("dlBtn").addEventListener("click", () => {
+    downloadCSV();
+    document.getElementById("msg").textContent = "已保存：" + DATA.filename + "（在「下载」文件夹里）。若之后文件丢了，24 小时内重新打开本链接还能补下载。";
+  });
+
+  document.getElementById("copyBtn").addEventListener("click", async () => {
+    const txt = buildCSV();
+    try {
+      await navigator.clipboard.writeText(txt);
+      document.getElementById("msg").textContent = "数据已复制，粘贴到聊天窗口发给主试即可。";
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = txt;
+      ta.style.cssText = "width:100%;height:120px;margin-top:10px;font-size:12px";
+      document.querySelector(".card").appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.getElementById("msg").textContent = "数据已选中并复制（也可手动 Ctrl+C）。";
+    }
+  });
+
+  if (auto) {
+    const st = document.getElementById("upStatus");
+    uploadData().then(() => {
+      st.textContent = "数据已自动上传给主试 ✓ 你不需要再做别的（想留底也可以点上面的按钮）。";
+      st.style.color = "#2e7d32";
+      clearLocalBackup();
+    }).catch(err => {
+      st.textContent = "自动上传没成功（" + (err && err.message ? err.message : err) +
+        "），请点下面的按钮保存文件并发给主试。";
+      st.style.color = "#c0392b";
+    });
+  }
+}
+
+async function runExperiment() {
+  const t0s = stamp();
+  S.startedAt = t0s.date + " " + t0s.time;
+  S.clock0 = performance.now();
+  // ---- 指导语 ----
+  const instrImg = IMAGES["instruction"] || null;
+  let r = await waitKey(["Enter", "Space"], () => drawImageContain(instrImg), null);
+  if (r.abort) return showEndPanel(true);
+
+  // ---- 练习（最多 3 轮） ----
+  let attempts = 0;
+  while (!DBG.skipPractice) {
+    attempts++;
+    const rows = S.practiceRows;   // 练习顺序由表格给出，不随机（与 E-Prime 版一致）
+    await ensureBuffers(rows, 0);
+    for (let i = 0; i < rows.length; i++) {
+      if (i + 1 < rows.length) ensureBuffers(rows, i + 1);
+      const ok = await runTrial(rows[i], "practice", i, 0, 0, "");
+      if (!ok) return showEndPanel(true);
+    }
+
+    const pe = await waitKey(["1", "2"], () => drawImageContain(IMAGES["5_Pra_end.png"]), null);
+    if (pe.abort) return showEndPanel(true);
+    if (pe.key === "1" || attempts >= CFG.max_practice_attempts) break;
+  }
+
+  // ---- 正式实验提示 ----
+  r = await waitKey(["Space"], () => drawImageContain(IMAGES["6_Exp.png"]), null);
+  if (r.abort) return showEndPanel(true);
+
+  // ---- 正式实验 ----
+  const rows = (DBG.maxTrials && DBG.maxTrials > 0) ? S.trialRows.slice(0, DBG.maxTrials) : S.trialRows;
+  const perPart = DBG.perPart || (CFG.trials_per_block * CFG.blocks_per_part);   // 正式为 128（640 = 5×128）
+  const nParts = Math.max(1, Math.round(rows.length / perPart));
+
+  await ensureBuffers(rows, 0);
+  for (let idx = 0; idx < rows.length; idx++) {
+    if (idx + 1 < rows.length) ensureBuffers(rows, idx + 1);
+
+    if (idx > 0 && idx % perPart === 0) {
+      const partDone = Math.floor(idx / perPart);
+      const br = await waitKey(["Space"], () => {
+        drawImageContain(IMAGES["7_break.png"]);
+        drawTextLines(["第 " + partDone + " / " + nParts + " 部分结束"], { y: H * 0.88, size: Math.max(18, Math.round(H * 0.035)) });
+      }, null);
+
+      if (br.abort) return showEndPanel(true);
+    }
+
+    const row = rows[idx];
+    const block = parseInt(row.Blockcount, 10) || (Math.floor(idx / CFG.trials_per_block) + 1);
+    const tib = parseInt(row.TrialInBlock, 10) || ((idx % CFG.trials_per_block) + 1);
+    const part = Math.floor((block - 1) / CFG.blocks_per_part) + 1;
+    const ok = await runTrial(row, "exp", idx, block, tib, part);
+    if (!ok) return showEndPanel(true);
+  }
+
+  // ---- 结束 ----
+  await waitKey(["Space", "Escape"], () => drawImageContain(IMAGES["8_end.png"]), null);
+  return showEndPanel(false);
+}
+
+/* ============================ 启动 ============================ */
+function setMsg(t) { document.getElementById("msg").textContent = t || ""; }
+function setProg(t, pct) {
+  document.getElementById("prog").textContent = t || "";
+  const wrap = document.getElementById("barWrap");
+  if (pct === undefined || pct === null) { wrap.style.display = "none"; return; }
+  wrap.style.display = "block";
+  document.getElementById("bar").style.width = Math.round(pct * 100) + "%";
+}
+
+function estimateFrameRate() {
+  return new Promise(resolve => {
+    const times = [];
+    const t0 = performance.now();
+    let closed = false;
+    const done = () => {
+      if (closed) return;
+      closed = true;
+      if (times.length < 5) return resolve(60);
+      const dt = (times[times.length - 1] - times[0]) / (times.length - 1);
+      resolve(dt > 0 ? Math.round(1000 / dt * 100) / 100 : 60);
+    };
+    const step = ts => {
+      if (closed) return;
+      times.push(ts);
+      if (times.length < 30 && performance.now() - t0 < 700) requestAnimationFrame(step);
+      else done();
+    };
+    requestAnimationFrame(step);
+    setTimeout(done, 900);
+  });
+}
+
+document.getElementById("startBtn").addEventListener("click", async () => {
+  const btn = document.getElementById("startBtn");
+  const pidRaw = document.getElementById("pid").value.trim().replace(/[^0-9A-Za-z]/g, "");
+  const initRaw = document.getElementById("initials").value.trim().replace(/[\\/:*?"<>|\s]/g, "");
+  if (!pidRaw) { setMsg("请填写被试编号（数字即可）。"); return; }
+  if (!initRaw) { setMsg("请填写姓名缩写（用于文件命名）。"); return; }
+
+  setMsg("");
+  btn.disabled = true;
+  btn.textContent = "正在准备…";
+
+  try {
+    // 1) 全屏（失败不阻塞）
+    try {
+      if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+        await document.documentElement.requestFullscreen();
+      }
+    } catch (e) { /* 忽略 */ }
+
+    resize();
+    setProg("正在初始化音频…", 0.02);
+    initAudioCtx();
+    if (actx.state === "suspended") { try { await actx.resume(); } catch (e) {} }
+
+    // 2) 读条件文件
+    setProg("正在读取实验条件…", 0.06);
+    const [assignment, practice, list1, list2, list3, list4] = await Promise.all([
+      fetchCSV("assignment.csv"), fetchCSV("practice_trials.csv"),
+      fetchCSV("list1.csv"), fetchCSV("list2.csv"), fetchCSV("list3.csv"), fetchCSV("list4.csv")
+    ]);
+    DATA.assignment = assignment;
+    const lists = { 1: list1, 2: list2, 3: list3, 4: list4 };
+
+    S.pid = pidRaw;
+    S.initials = initRaw;
+    S.session = "001";
+    S.listNo = assignVersion(pidRaw, "");
+    S.listName = "version" + S.listNo;
+
+    S.trialRows = (lists[S.listNo] || [])
+      .slice()
+      .sort((a, b) => parseInt(a.Trialcount, 10) - parseInt(b.Trialcount, 10));
+    if (!S.trialRows.length) throw new Error("没有找到 version" + S.listNo + " 的试次，请检查 list" + S.listNo + ".csv");
+
+    S.practiceRows = practice.slice(0, CFG.n_practice);   // 顺序固定，不随机
+
+    const now = stamp();
+    DATA.filename = S.pid + "_" + S.initials + "_ver" + S.listNo + "_" + now.file + ".csv";
+
+    // 3) 图片（指导语 + 各屏 + 本版本涉及的反应屏）
+    setProg("正在加载刺激图片…", 0.12);
+    IMAGES["instruction"] = await loadImage(RES + INSTRUCTION_IMG);
+    for (let i = 0; i < IMG_NAMES.length; i++) {
+      IMAGES[IMG_NAMES[i]] = await loadImage(RES + IMG_NAMES[i]);
+    }
+    const respImgs = [...new Set(S.practiceRows.concat(S.trialRows).map(r => r.RespImg).filter(Boolean))];
+    let done = 0;
+    for (const rel of respImgs) {
+      await getImage(rel).catch(() => null);
+      done++;
+      setProg("正在加载反应屏图片…（" + done + "/" + respImgs.length + "）", 0.12 + 0.2 * done / respImgs.length);
+    }
+
+    // 4) 哔声 + 首批音频
+    setProg("正在加载音频…", 0.32);
+    beepBuffer = await getBuffer(RES + "Beep.wav");
+    await ensureBuffers(S.practiceRows, 0);
+    setProg("正在加载音频…", 0.55);
+    await ensureBuffers(S.trialRows, 0);
+
+    // 5) 测帧率
+    setProg("正在校准显示…", 0.9);
+    S.frameRate = await estimateFrameRate();
+
+    setProg("准备就绪", 1);
+    document.getElementById("panel").style.display = "none";
+    document.body.style.cursor = "none";
+    clearScreen();
+    await hold(0.3, null);
+
+    await runExperiment();
+  } catch (err) {
+    console.error(err);
+    btn.disabled = false;
+    btn.textContent = "重新开始";
+    setMsg("启动失败：" + (err && err.message ? err.message : err));
+    setProg("", null);
+  }
+});
+
+// 初始绘制
+resize();
+clearScreen();
+
+// 上次的数据（浏览器崩了 / 提前关了 / 文件被删了）→ 24 小时内给一个补救入口
+(function showBackupNotice() {
+  const bk = readLocalBackup();
+  if (!bk) return;
+  const HOURS = 24;
+  if (!bk.at || Date.now() - bk.at > HOURS * 3600 * 1000) { clearLocalBackup(); return; }
+  const mins = Math.max(1, Math.round((Date.now() - (bk.at || Date.now())) / 60000));
+  const when = mins < 60 ? (mins + " 分钟前") : (Math.round(mins / 60) + " 小时前");
+  const card = document.querySelector(".card");
+  const div = document.createElement("div");
+  div.style.cssText = "margin:0 0 16px;padding:12px 14px;border:1px solid #f0d9a8;background:#fffaf0;border-radius:10px;font-size:13px;line-height:1.6;color:#8a6d3b";
+  const head = bk.done
+    ? '上次实验的数据（' + (bk.filename || "未知文件") + '，' + when + '，已经保存过一次）。<br>如果主试没收到，或文件被误删了，可以在这里补下载：'
+    : '检测到上次未保存的数据（' + (bk.filename || "未知文件") + '，' + when + '）。<br>如果那是您刚做完的实验，请点这里下载：';
+  div.innerHTML = head + '<br>' +
+    '<button id="bkBtn" style="margin-top:8px;height:34px;padding:0 14px;border:1px solid #d9b26a;background:#fff;border-radius:8px;cursor:pointer">补下载上次的数据</button>' +
+    '<button id="bkDel" style="margin-top:8px;margin-left:8px;height:34px;padding:0 14px;border:1px solid #ddd;background:#fff;border-radius:8px;cursor:pointer;color:#999">不需要了，删除</button>';
+  card.insertBefore(div, card.querySelector(".row"));
+  div.querySelector("#bkBtn").addEventListener("click", () => {
+    downloadBackup(bk);
+    div.textContent = "已保存：" + (bk.filename || "backup.csv") + "（在「下载」文件夹里）";
+  });
+  div.querySelector("#bkDel").addEventListener("click", () => { clearLocalBackup(); div.remove(); });
+})();
+</script>
+</body>
+</html>

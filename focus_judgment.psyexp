@@ -1,0 +1,1034 @@
+<PsychoPy2experiment encoding="utf-8" version="2026.2.4">
+  <Settings>
+    <Param val="use prefs" valType="str" updates="None" name="Audio lib" />
+    <Param val="" valType="str" updates="None" name="Completed URL" />
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter" />
+    <Param val="'data/' + expInfo['participant'] + '_' + expName + '_' + expInfo['date']" valType="code" updates="None" name="Data filename" />
+    <Param val="True" valType="bool" updates="None" name="Enable Escape" />
+    <Param val="Thank you for your patience." valType="str" updates="None" name="End Message" />
+    <Param val="{'participant': '', 'session': '001', 'listNo': ''}" valType="code" updates="None" name="Experiment info" />
+    <Param val="True" valType="bool" updates="None" name="Force stereo" />
+    <Param val="True" valType="bool" updates="None" name="Full-screen window" />
+    <Param val="" valType="str" updates="None" name="HTML path" />
+    <Param val="" valType="str" updates="None" name="Incomplete URL" />
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor" />
+    <Param val="[&quot;resources/5_Pra_end.png&quot;, &quot;resources/6_Exp.png&quot;, &quot;resources/7_break.png&quot;, &quot;resources/8_end.png&quot;, &quot;resources/Beep.wav&quot;, &quot;resources/practice_trials.csv&quot;, &quot;resources/list1.csv&quot;, &quot;resources/list2.csv&quot;, &quot;resources/list3.csv&quot;, &quot;resources/list4.csv&quot;, &quot;resources/audio/IFP/001_IFP_S1_T3T1_WS.wav&quot;, &quot;resources/audio/IFP/002_IFP_S1_T3T1_IS.wav&quot;, &quot;resources/audio/IFP/003_IFP_S1_T3T1_MS.wav&quot;, &quot;resources/audio/IFP/004_IFP_S1_T3T1_FS.wav&quot;, &quot;resources/audio/IFP/006_IFP_S1_T3T1_IQ.wav&quot;, &quot;resources/audio/IFP/007_IFP_S1_T3T1_MQ.wav&quot;, &quot;resources/audio/IFP/008_IFP_S1_T3T1_FQ.wav&quot;, &quot;resources/audio/IFP/009_IFP_S2_T2T2_WS.wav&quot;, &quot;resources/audio/IFP/010_IFP_S2_T2T2_IS.wav&quot;, &quot;resources/audio/IFP/012_IFP_S2_T2T2_FS.wav&quot;, &quot;resources/audio/IFP/013_IFP_S2_T2T2_WQ.wav&quot;, &quot;resources/audio/IFP/014_IFP_S2_T2T2_IQ.wav&quot;, &quot;resources/audio/IFP/015_IFP_S2_T2T2_MQ.wav&quot;, &quot;resources/audio/IFP/016_IFP_S2_T2T2_FQ.wav&quot;, &quot;resources/audio/IFP/017_IFP_S3_T1T2_WS.wav&quot;, &quot;resources/audio/IFP/018_IFP_S3_T1T2_IS.wav&quot;, &quot;resources/audio/IFP/019_IFP_S3_T1T2_MS.wav&quot;, &quot;resources/audio/IFP/020_IFP_S3_T1T2_FS.wav&quot;, &quot;resources/audio/IFP/021_IFP_S3_T1T2_WQ.wav&quot;, &quot;resources/audio/IFP/022_IFP_S3_T1T2_IQ.wav&quot;, &quot;resources/audio/IFP/023_IFP_S3_T1T2_MQ.wav&quot;, &quot;resources/audio/IFP/024_IFP_S3_T1T2_FQ.wav&quot;, &quot;resources/audio/IFP/025_IFP_S4_T1T2_WS.wav&quot;, &quot;resources/audio/IFP/026_IFP_S4_T1T2_IS.wav&quot;, &quot;resources/audio/IFP/027_IFP_S4_T1T2_MS.wav&quot;, &quot;resources/audio/IFP/028_IFP_S4_T1T2_FS.wav&quot;, &quot;resources/audio/IFP/029_IFP_S4_T1T2_WQ.wav&quot;, &quot;resources/audio/IFP/030_IFP_S4_T1T2_IQ.wav&quot;, &quot;resources/audio/IFP/031_IFP_S4_T1T2_MQ.wav&quot;, &quot;resources/audio/IFP/033_IFP_S5_T3T1_WS.wav&quot;, &quot;resources/audio/IFP/034_IFP_S5_T3T1_IS.wav&quot;, &quot;resources/audio/IFP/035_IFP_S5_T3T1_MS.wav&quot;, &quot;resources/audio/IFP/037_IFP_S5_T3T1_WQ.wav&quot;, &quot;resources/audio/IFP/038_IFP_S5_T3T1_IQ.wav&quot;, &quot;resources/audio/IFP/039_IFP_S5_T3T1_MQ.wav&quot;, &quot;resources/audio/IFP/040_IFP_S5_T3T1_FQ.wav&quot;, &quot;resources/audio/IFP/041_IFP_S6_T1T4_WS.wav&quot;, &quot;resources/audio/IFP/042_IFP_S6_T1T4_IS.wav&quot;, &quot;resources/audio/IFP/043_IFP_S6_T1T4_MS.wav&quot;, &quot;resources/audio/IFP/044_IFP_S6_T1T4_FS.wav&quot;, &quot;resources/audio/IFP/045_IFP_S6_T1T4_WQ.wav&quot;, &quot;resources/audio/IFP/047_IFP_S6_T1T4_MQ.wav&quot;, &quot;resources/audio/IFP/048_IFP_S6_T1T4_FQ.wav&quot;, &quot;resources/audio/IFP/049_IFP_S7_T1T3_WS.wav&quot;, &quot;resources/audio/IFP/050_IFP_S7_T1T3_IS.wav&quot;, &quot;resources/audio/IFP/051_IFP_S7_T1T3_MS.wav&quot;, &quot;resources/audio/IFP/052_IFP_S7_T1T3_FS.wav&quot;, &quot;resources/audio/IFP/053_IFP_S7_T1T3_WQ.wav&quot;, &quot;resources/audio/IFP/054_IFP_S7_T1T3_IQ.wav&quot;, &quot;resources/audio/IFP/055_IFP_S7_T1T3_MQ.wav&quot;, &quot;resources/audio/IFP/056_IFP_S7_T1T3_FQ.wav&quot;, &quot;resources/audio/IFP/057_IFP_S8_T4T1_WS.wav&quot;, &quot;resources/audio/IFP/058_IFP_S8_T4T1_IS.wav&quot;, &quot;resources/audio/IFP/059_IFP_S8_T4T1_MS.wav&quot;, &quot;resources/audio/IFP/061_IFP_S8_T4T1_WQ.wav&quot;, &quot;resources/audio/IFP/063_IFP_S8_T4T1_MQ.wav&quot;, &quot;resources/audio/IF/001_IF_A_T1T1_WS.wav&quot;, &quot;resources/audio/IF/002_IF_A_T1T1_IS.wav&quot;, &quot;resources/audio/IF/003_IF_A_T1T1_MS.wav&quot;, &quot;resources/audio/IF/003_IF_A_T1T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/003_IF_A_T1T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/004_IF_A_T1T1_FS.wav&quot;, &quot;resources/audio/IF/005_IF_A_T1T1_WQ.wav&quot;, &quot;resources/audio/IF/006_IF_A_T1T1_IQ.wav&quot;, &quot;resources/audio/IF/007_IF_A_T1T1_MQ.wav&quot;, &quot;resources/audio/IF/008_IF_A_T1T1_FQ.wav&quot;, &quot;resources/audio/IF/009_IF_A_T1T2_WS.wav&quot;, &quot;resources/audio/IF/010_IF_A_T1T2_IS.wav&quot;, &quot;resources/audio/IF/011_IF_A_T1T2_MS.wav&quot;, &quot;resources/audio/IF/011_IF_A_T1T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/011_IF_A_T1T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/012_IF_A_T1T2_FS.wav&quot;, &quot;resources/audio/IF/013_IF_A_T1T2_WQ.wav&quot;, &quot;resources/audio/IF/014_IF_A_T1T2_IQ.wav&quot;, &quot;resources/audio/IF/015_IF_A_T1T2_MQ.wav&quot;, &quot;resources/audio/IF/016_IF_A_T1T2_FQ.wav&quot;, &quot;resources/audio/IF/017_IF_A_T1T3_WS.wav&quot;, &quot;resources/audio/IF/018_IF_A_T1T3_IS.wav&quot;, &quot;resources/audio/IF/019_IF_A_T1T3_MS.wav&quot;, &quot;resources/audio/IF/019_IF_A_T1T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/019_IF_A_T1T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/020_IF_A_T1T3_FS.wav&quot;, &quot;resources/audio/IF/021_IF_A_T1T3_WQ.wav&quot;, &quot;resources/audio/IF/022_IF_A_T1T3_IQ.wav&quot;, &quot;resources/audio/IF/023_IF_A_T1T3_MQ.wav&quot;, &quot;resources/audio/IF/024_IF_A_T1T3_FQ.wav&quot;, &quot;resources/audio/IF/025_IF_A_T1T4_WS.wav&quot;, &quot;resources/audio/IF/026_IF_A_T1T4_IS.wav&quot;, &quot;resources/audio/IF/027_IF_A_T1T4_MS.wav&quot;, &quot;resources/audio/IF/027_IF_A_T1T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/027_IF_A_T1T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/028_IF_A_T1T4_FS.wav&quot;, &quot;resources/audio/IF/029_IF_A_T1T4_WQ.wav&quot;, &quot;resources/audio/IF/030_IF_A_T1T4_IQ.wav&quot;, &quot;resources/audio/IF/031_IF_A_T1T4_MQ.wav&quot;, &quot;resources/audio/IF/032_IF_A_T1T4_FQ.wav&quot;, &quot;resources/audio/IF/033_IF_A_T2T1_WS.wav&quot;, &quot;resources/audio/IF/034_IF_A_T2T1_IS.wav&quot;, &quot;resources/audio/IF/035_IF_A_T2T1_MS.wav&quot;, &quot;resources/audio/IF/035_IF_A_T2T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/035_IF_A_T2T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/036_IF_A_T2T1_FS.wav&quot;, &quot;resources/audio/IF/037_IF_A_T2T1_WQ.wav&quot;, &quot;resources/audio/IF/038_IF_A_T2T1_IQ.wav&quot;, &quot;resources/audio/IF/039_IF_A_T2T1_MQ.wav&quot;, &quot;resources/audio/IF/040_IF_A_T2T1_FQ.wav&quot;, &quot;resources/audio/IF/041_IF_A_T2T2_WS.wav&quot;, &quot;resources/audio/IF/042_IF_A_T2T2_IS.wav&quot;, &quot;resources/audio/IF/043_IF_A_T2T2_MS.wav&quot;, &quot;resources/audio/IF/043_IF_A_T2T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/043_IF_A_T2T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/044_IF_A_T2T2_FS.wav&quot;, &quot;resources/audio/IF/045_IF_A_T2T2_WQ.wav&quot;, &quot;resources/audio/IF/046_IF_A_T2T2_IQ.wav&quot;, &quot;resources/audio/IF/047_IF_A_T2T2_MQ.wav&quot;, &quot;resources/audio/IF/048_IF_A_T2T2_FQ.wav&quot;, &quot;resources/audio/IF/049_IF_A_T2T3_WS.wav&quot;, &quot;resources/audio/IF/050_IF_A_T2T3_IS.wav&quot;, &quot;resources/audio/IF/051_IF_A_T2T3_MS.wav&quot;, &quot;resources/audio/IF/051_IF_A_T2T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/051_IF_A_T2T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/052_IF_A_T2T3_FS.wav&quot;, &quot;resources/audio/IF/053_IF_A_T2T3_WQ.wav&quot;, &quot;resources/audio/IF/054_IF_A_T2T3_IQ.wav&quot;, &quot;resources/audio/IF/055_IF_A_T2T3_MQ.wav&quot;, &quot;resources/audio/IF/056_IF_A_T2T3_FQ.wav&quot;, &quot;resources/audio/IF/057_IF_A_T2T4_WS.wav&quot;, &quot;resources/audio/IF/058_IF_A_T2T4_IS.wav&quot;, &quot;resources/audio/IF/059_IF_A_T2T4_MS.wav&quot;, &quot;resources/audio/IF/059_IF_A_T2T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/059_IF_A_T2T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/060_IF_A_T2T4_FS.wav&quot;, &quot;resources/audio/IF/061_IF_A_T2T4_WQ.wav&quot;, &quot;resources/audio/IF/062_IF_A_T2T4_IQ.wav&quot;, &quot;resources/audio/IF/063_IF_A_T2T4_MQ.wav&quot;, &quot;resources/audio/IF/064_IF_A_T2T4_FQ.wav&quot;, &quot;resources/audio/IF/065_IF_A_T3T1_WS.wav&quot;, &quot;resources/audio/IF/066_IF_A_T3T1_IS.wav&quot;, &quot;resources/audio/IF/067_IF_A_T3T1_MS.wav&quot;, &quot;resources/audio/IF/067_IF_A_T3T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/067_IF_A_T3T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/068_IF_A_T3T1_FS.wav&quot;, &quot;resources/audio/IF/069_IF_A_T3T1_WQ.wav&quot;, &quot;resources/audio/IF/070_IF_A_T3T1_IQ.wav&quot;, &quot;resources/audio/IF/071_IF_A_T3T1_MQ.wav&quot;, &quot;resources/audio/IF/072_IF_A_T3T1_FQ.wav&quot;, &quot;resources/audio/IF/073_IF_A_T3T2_WS.wav&quot;, &quot;resources/audio/IF/074_IF_A_T3T2_IS.wav&quot;, &quot;resources/audio/IF/075_IF_A_T3T2_MS.wav&quot;, &quot;resources/audio/IF/075_IF_A_T3T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/075_IF_A_T3T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/076_IF_A_T3T2_FS.wav&quot;, &quot;resources/audio/IF/077_IF_A_T3T2_WQ.wav&quot;, &quot;resources/audio/IF/078_IF_A_T3T2_IQ.wav&quot;, &quot;resources/audio/IF/079_IF_A_T3T2_MQ.wav&quot;, &quot;resources/audio/IF/080_IF_A_T3T2_FQ.wav&quot;, &quot;resources/audio/IF/081_IF_A_T3T3_WS.wav&quot;, &quot;resources/audio/IF/082_IF_A_T3T3_IS.wav&quot;, &quot;resources/audio/IF/083_IF_A_T3T3_MS.wav&quot;, &quot;resources/audio/IF/083_IF_A_T3T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/083_IF_A_T3T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/084_IF_A_T3T3_FS.wav&quot;, &quot;resources/audio/IF/085_IF_A_T3T3_WQ.wav&quot;, &quot;resources/audio/IF/086_IF_A_T3T3_IQ.wav&quot;, &quot;resources/audio/IF/087_IF_A_T3T3_MQ.wav&quot;, &quot;resources/audio/IF/088_IF_A_T3T3_FQ.wav&quot;, &quot;resources/audio/IF/089_IF_A_T3T4_WS.wav&quot;, &quot;resources/audio/IF/090_IF_A_T3T4_IS.wav&quot;, &quot;resources/audio/IF/091_IF_A_T3T4_MS.wav&quot;, &quot;resources/audio/IF/091_IF_A_T3T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/091_IF_A_T3T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/092_IF_A_T3T4_FS.wav&quot;, &quot;resources/audio/IF/093_IF_A_T3T4_WQ.wav&quot;, &quot;resources/audio/IF/094_IF_A_T3T4_IQ.wav&quot;, &quot;resources/audio/IF/095_IF_A_T3T4_MQ.wav&quot;, &quot;resources/audio/IF/096_IF_A_T3T4_FQ.wav&quot;, &quot;resources/audio/IF/097_IF_A_T4T1_WS.wav&quot;, &quot;resources/audio/IF/098_IF_A_T4T1_IS.wav&quot;, &quot;resources/audio/IF/099_IF_A_T4T1_MS.wav&quot;, &quot;resources/audio/IF/099_IF_A_T4T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/099_IF_A_T4T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/100_IF_A_T4T1_FS.wav&quot;, &quot;resources/audio/IF/101_IF_A_T4T1_WQ.wav&quot;, &quot;resources/audio/IF/102_IF_A_T4T1_IQ.wav&quot;, &quot;resources/audio/IF/103_IF_A_T4T1_MQ.wav&quot;, &quot;resources/audio/IF/104_IF_A_T4T1_FQ.wav&quot;, &quot;resources/audio/IF/105_IF_A_T4T2_WS.wav&quot;, &quot;resources/audio/IF/106_IF_A_T4T2_IS.wav&quot;, &quot;resources/audio/IF/107_IF_A_T4T2_MS.wav&quot;, &quot;resources/audio/IF/107_IF_A_T4T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/107_IF_A_T4T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/108_IF_A_T4T2_FS.wav&quot;, &quot;resources/audio/IF/109_IF_A_T4T2_WQ.wav&quot;, &quot;resources/audio/IF/110_IF_A_T4T2_IQ.wav&quot;, &quot;resources/audio/IF/111_IF_A_T4T2_MQ.wav&quot;, &quot;resources/audio/IF/112_IF_A_T4T2_FQ.wav&quot;, &quot;resources/audio/IF/113_IF_A_T4T3_WS.wav&quot;, &quot;resources/audio/IF/114_IF_A_T4T3_IS.wav&quot;, &quot;resources/audio/IF/115_IF_A_T4T3_MS.wav&quot;, &quot;resources/audio/IF/115_IF_A_T4T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/115_IF_A_T4T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/116_IF_A_T4T3_FS.wav&quot;, &quot;resources/audio/IF/117_IF_A_T4T3_WQ.wav&quot;, &quot;resources/audio/IF/118_IF_A_T4T3_IQ.wav&quot;, &quot;resources/audio/IF/119_IF_A_T4T3_MQ.wav&quot;, &quot;resources/audio/IF/120_IF_A_T4T3_FQ.wav&quot;, &quot;resources/audio/IF/121_IF_A_T4T4_WS.wav&quot;, &quot;resources/audio/IF/122_IF_A_T4T4_IS.wav&quot;, &quot;resources/audio/IF/123_IF_A_T4T4_MS.wav&quot;, &quot;resources/audio/IF/123_IF_A_T4T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/123_IF_A_T4T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/124_IF_A_T4T4_FS.wav&quot;, &quot;resources/audio/IF/125_IF_A_T4T4_WQ.wav&quot;, &quot;resources/audio/IF/126_IF_A_T4T4_IQ.wav&quot;, &quot;resources/audio/IF/127_IF_A_T4T4_MQ.wav&quot;, &quot;resources/audio/IF/128_IF_A_T4T4_FQ.wav&quot;, &quot;resources/audio/IF/129_IF_B_T1T1_WS.wav&quot;, &quot;resources/audio/IF/130_IF_B_T1T1_IS.wav&quot;, &quot;resources/audio/IF/131_IF_B_T1T1_MS.wav&quot;, &quot;resources/audio/IF/131_IF_B_T1T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/131_IF_B_T1T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/132_IF_B_T1T1_FS.wav&quot;, &quot;resources/audio/IF/133_IF_B_T1T1_WQ.wav&quot;, &quot;resources/audio/IF/134_IF_B_T1T1_IQ.wav&quot;, &quot;resources/audio/IF/135_IF_B_T1T1_MQ.wav&quot;, &quot;resources/audio/IF/136_IF_B_T1T1_FQ.wav&quot;, &quot;resources/audio/IF/137_IF_B_T1T2_WS.wav&quot;, &quot;resources/audio/IF/138_IF_B_T1T2_IS.wav&quot;, &quot;resources/audio/IF/139_IF_B_T1T2_MS.wav&quot;, &quot;resources/audio/IF/139_IF_B_T1T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/139_IF_B_T1T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/140_IF_B_T1T2_FS.wav&quot;, &quot;resources/audio/IF/141_IF_B_T1T2_WQ.wav&quot;, &quot;resources/audio/IF/142_IF_B_T1T2_IQ.wav&quot;, &quot;resources/audio/IF/143_IF_B_T1T2_MQ.wav&quot;, &quot;resources/audio/IF/144_IF_B_T1T2_FQ.wav&quot;, &quot;resources/audio/IF/145_IF_B_T1T3_WS.wav&quot;, &quot;resources/audio/IF/146_IF_B_T1T3_IS.wav&quot;, &quot;resources/audio/IF/147_IF_B_T1T3_MS.wav&quot;, &quot;resources/audio/IF/147_IF_B_T1T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/147_IF_B_T1T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/148_IF_B_T1T3_FS.wav&quot;, &quot;resources/audio/IF/149_IF_B_T1T3_WQ.wav&quot;, &quot;resources/audio/IF/150_IF_B_T1T3_IQ.wav&quot;, &quot;resources/audio/IF/151_IF_B_T1T3_MQ.wav&quot;, &quot;resources/audio/IF/152_IF_B_T1T3_FQ.wav&quot;, &quot;resources/audio/IF/153_IF_B_T1T4_WS.wav&quot;, &quot;resources/audio/IF/154_IF_B_T1T4_IS.wav&quot;, &quot;resources/audio/IF/155_IF_B_T1T4_MS.wav&quot;, &quot;resources/audio/IF/155_IF_B_T1T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/155_IF_B_T1T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/156_IF_B_T1T4_FS.wav&quot;, &quot;resources/audio/IF/157_IF_B_T1T4_WQ.wav&quot;, &quot;resources/audio/IF/158_IF_B_T1T4_IQ.wav&quot;, &quot;resources/audio/IF/159_IF_B_T1T4_MQ.wav&quot;, &quot;resources/audio/IF/160_IF_B_T1T4_FQ.wav&quot;, &quot;resources/audio/IF/161_IF_B_T2T1_WS.wav&quot;, &quot;resources/audio/IF/162_IF_B_T2T1_IS.wav&quot;, &quot;resources/audio/IF/163_IF_B_T2T1_MS.wav&quot;, &quot;resources/audio/IF/163_IF_B_T2T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/163_IF_B_T2T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/164_IF_B_T2T1_FS.wav&quot;, &quot;resources/audio/IF/165_IF_B_T2T1_WQ.wav&quot;, &quot;resources/audio/IF/166_IF_B_T2T1_IQ.wav&quot;, &quot;resources/audio/IF/167_IF_B_T2T1_MQ.wav&quot;, &quot;resources/audio/IF/168_IF_B_T2T1_FQ.wav&quot;, &quot;resources/audio/IF/169_IF_B_T2T2_WS.wav&quot;, &quot;resources/audio/IF/170_IF_B_T2T2_IS.wav&quot;, &quot;resources/audio/IF/171_IF_B_T2T2_MS.wav&quot;, &quot;resources/audio/IF/171_IF_B_T2T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/171_IF_B_T2T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/172_IF_B_T2T2_FS.wav&quot;, &quot;resources/audio/IF/173_IF_B_T2T2_WQ.wav&quot;, &quot;resources/audio/IF/174_IF_B_T2T2_IQ.wav&quot;, &quot;resources/audio/IF/175_IF_B_T2T2_MQ.wav&quot;, &quot;resources/audio/IF/176_IF_B_T2T2_FQ.wav&quot;, &quot;resources/audio/IF/177_IF_B_T2T3_WS.wav&quot;, &quot;resources/audio/IF/178_IF_B_T2T3_IS.wav&quot;, &quot;resources/audio/IF/179_IF_B_T2T3_MS.wav&quot;, &quot;resources/audio/IF/179_IF_B_T2T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/179_IF_B_T2T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/180_IF_B_T2T3_FS.wav&quot;, &quot;resources/audio/IF/181_IF_B_T2T3_WQ.wav&quot;, &quot;resources/audio/IF/182_IF_B_T2T3_IQ.wav&quot;, &quot;resources/audio/IF/183_IF_B_T2T3_MQ.wav&quot;, &quot;resources/audio/IF/184_IF_B_T2T3_FQ.wav&quot;, &quot;resources/audio/IF/185_IF_B_T2T4_WS.wav&quot;, &quot;resources/audio/IF/186_IF_B_T2T4_IS.wav&quot;, &quot;resources/audio/IF/187_IF_B_T2T4_MS.wav&quot;, &quot;resources/audio/IF/187_IF_B_T2T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/187_IF_B_T2T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/188_IF_B_T2T4_FS.wav&quot;, &quot;resources/audio/IF/189_IF_B_T2T4_WQ.wav&quot;, &quot;resources/audio/IF/190_IF_B_T2T4_IQ.wav&quot;, &quot;resources/audio/IF/191_IF_B_T2T4_MQ.wav&quot;, &quot;resources/audio/IF/192_IF_B_T2T4_FQ.wav&quot;, &quot;resources/audio/IF/193_IF_B_T3T1_WS.wav&quot;, &quot;resources/audio/IF/194_IF_B_T3T1_IS.wav&quot;, &quot;resources/audio/IF/195_IF_B_T3T1_MS.wav&quot;, &quot;resources/audio/IF/195_IF_B_T3T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/195_IF_B_T3T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/196_IF_B_T3T1_FS.wav&quot;, &quot;resources/audio/IF/197_IF_B_T3T1_WQ.wav&quot;, &quot;resources/audio/IF/198_IF_B_T3T1_IQ.wav&quot;, &quot;resources/audio/IF/199_IF_B_T3T1_MQ.wav&quot;, &quot;resources/audio/IF/200_IF_B_T3T1_FQ.wav&quot;, &quot;resources/audio/IF/201_IF_B_T3T2_WS.wav&quot;, &quot;resources/audio/IF/202_IF_B_T3T2_IS.wav&quot;, &quot;resources/audio/IF/203_IF_B_T3T2_MS.wav&quot;, &quot;resources/audio/IF/203_IF_B_T3T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/203_IF_B_T3T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/204_IF_B_T3T2_FS.wav&quot;, &quot;resources/audio/IF/205_IF_B_T3T2_WQ.wav&quot;, &quot;resources/audio/IF/206_IF_B_T3T2_IQ.wav&quot;, &quot;resources/audio/IF/207_IF_B_T3T2_MQ.wav&quot;, &quot;resources/audio/IF/208_IF_B_T3T2_FQ.wav&quot;, &quot;resources/audio/IF/209_IF_B_T3T3_WS.wav&quot;, &quot;resources/audio/IF/210_IF_B_T3T3_IS.wav&quot;, &quot;resources/audio/IF/211_IF_B_T3T3_MS.wav&quot;, &quot;resources/audio/IF/211_IF_B_T3T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/211_IF_B_T3T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/212_IF_B_T3T3_FS.wav&quot;, &quot;resources/audio/IF/213_IF_B_T3T3_WQ.wav&quot;, &quot;resources/audio/IF/214_IF_B_T3T3_IQ.wav&quot;, &quot;resources/audio/IF/215_IF_B_T3T3_MQ.wav&quot;, &quot;resources/audio/IF/216_IF_B_T3T3_FQ.wav&quot;, &quot;resources/audio/IF/217_IF_B_T3T4_WS.wav&quot;, &quot;resources/audio/IF/218_IF_B_T3T4_IS.wav&quot;, &quot;resources/audio/IF/219_IF_B_T3T4_MS.wav&quot;, &quot;resources/audio/IF/219_IF_B_T3T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/219_IF_B_T3T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/220_IF_B_T3T4_FS.wav&quot;, &quot;resources/audio/IF/221_IF_B_T3T4_WQ.wav&quot;, &quot;resources/audio/IF/222_IF_B_T3T4_IQ.wav&quot;, &quot;resources/audio/IF/223_IF_B_T3T4_MQ.wav&quot;, &quot;resources/audio/IF/224_IF_B_T3T4_FQ.wav&quot;, &quot;resources/audio/IF/225_IF_B_T4T1_WS.wav&quot;, &quot;resources/audio/IF/226_IF_B_T4T1_IS.wav&quot;, &quot;resources/audio/IF/227_IF_B_T4T1_MS.wav&quot;, &quot;resources/audio/IF/227_IF_B_T4T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/227_IF_B_T4T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/228_IF_B_T4T1_FS.wav&quot;, &quot;resources/audio/IF/229_IF_B_T4T1_WQ.wav&quot;, &quot;resources/audio/IF/230_IF_B_T4T1_IQ.wav&quot;, &quot;resources/audio/IF/231_IF_B_T4T1_MQ.wav&quot;, &quot;resources/audio/IF/232_IF_B_T4T1_FQ.wav&quot;, &quot;resources/audio/IF/233_IF_B_T4T2_WS.wav&quot;, &quot;resources/audio/IF/234_IF_B_T4T2_IS.wav&quot;, &quot;resources/audio/IF/235_IF_B_T4T2_MS.wav&quot;, &quot;resources/audio/IF/235_IF_B_T4T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/235_IF_B_T4T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/236_IF_B_T4T2_FS.wav&quot;, &quot;resources/audio/IF/237_IF_B_T4T2_WQ.wav&quot;, &quot;resources/audio/IF/238_IF_B_T4T2_IQ.wav&quot;, &quot;resources/audio/IF/239_IF_B_T4T2_MQ.wav&quot;, &quot;resources/audio/IF/240_IF_B_T4T2_FQ.wav&quot;, &quot;resources/audio/IF/241_IF_B_T4T3_WS.wav&quot;, &quot;resources/audio/IF/242_IF_B_T4T3_IS.wav&quot;, &quot;resources/audio/IF/243_IF_B_T4T3_MS.wav&quot;, &quot;resources/audio/IF/243_IF_B_T4T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/243_IF_B_T4T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/244_IF_B_T4T3_FS.wav&quot;, &quot;resources/audio/IF/245_IF_B_T4T3_WQ.wav&quot;, &quot;resources/audio/IF/246_IF_B_T4T3_IQ.wav&quot;, &quot;resources/audio/IF/247_IF_B_T4T3_MQ.wav&quot;, &quot;resources/audio/IF/248_IF_B_T4T3_FQ.wav&quot;, &quot;resources/audio/IF/249_IF_B_T4T4_WS.wav&quot;, &quot;resources/audio/IF/250_IF_B_T4T4_IS.wav&quot;, &quot;resources/audio/IF/251_IF_B_T4T4_MS.wav&quot;, &quot;resources/audio/IF/251_IF_B_T4T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/251_IF_B_T4T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/252_IF_B_T4T4_FS.wav&quot;, &quot;resources/audio/IF/253_IF_B_T4T4_WQ.wav&quot;, &quot;resources/audio/IF/254_IF_B_T4T4_IQ.wav&quot;, &quot;resources/audio/IF/255_IF_B_T4T4_MQ.wav&quot;, &quot;resources/audio/IF/256_IF_B_T4T4_FQ.wav&quot;, &quot;resources/audio/IF/257_IF_C_T1T1_WS.wav&quot;, &quot;resources/audio/IF/258_IF_C_T1T1_IS.wav&quot;, &quot;resources/audio/IF/259_IF_C_T1T1_MS.wav&quot;, &quot;resources/audio/IF/259_IF_C_T1T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/259_IF_C_T1T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/260_IF_C_T1T1_FS.wav&quot;, &quot;resources/audio/IF/261_IF_C_T1T1_WQ.wav&quot;, &quot;resources/audio/IF/262_IF_C_T1T1_IQ.wav&quot;, &quot;resources/audio/IF/263_IF_C_T1T1_MQ.wav&quot;, &quot;resources/audio/IF/264_IF_C_T1T1_FQ.wav&quot;, &quot;resources/audio/IF/265_IF_C_T1T2_WS.wav&quot;, &quot;resources/audio/IF/266_IF_C_T1T2_IS.wav&quot;, &quot;resources/audio/IF/267_IF_C_T1T2_MS.wav&quot;, &quot;resources/audio/IF/267_IF_C_T1T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/267_IF_C_T1T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/268_IF_C_T1T2_FS.wav&quot;, &quot;resources/audio/IF/269_IF_C_T1T2_WQ.wav&quot;, &quot;resources/audio/IF/270_IF_C_T1T2_IQ.wav&quot;, &quot;resources/audio/IF/271_IF_C_T1T2_MQ.wav&quot;, &quot;resources/audio/IF/272_IF_C_T1T2_FQ.wav&quot;, &quot;resources/audio/IF/273_IF_C_T1T3_WS.wav&quot;, &quot;resources/audio/IF/274_IF_C_T1T3_IS.wav&quot;, &quot;resources/audio/IF/275_IF_C_T1T3_MS.wav&quot;, &quot;resources/audio/IF/275_IF_C_T1T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/275_IF_C_T1T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/276_IF_C_T1T3_FS.wav&quot;, &quot;resources/audio/IF/277_IF_C_T1T3_WQ.wav&quot;, &quot;resources/audio/IF/278_IF_C_T1T3_IQ.wav&quot;, &quot;resources/audio/IF/279_IF_C_T1T3_MQ.wav&quot;, &quot;resources/audio/IF/280_IF_C_T1T3_FQ.wav&quot;, &quot;resources/audio/IF/281_IF_C_T1T4_WS.wav&quot;, &quot;resources/audio/IF/282_IF_C_T1T4_IS.wav&quot;, &quot;resources/audio/IF/283_IF_C_T1T4_MS.wav&quot;, &quot;resources/audio/IF/283_IF_C_T1T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/283_IF_C_T1T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/284_IF_C_T1T4_FS.wav&quot;, &quot;resources/audio/IF/285_IF_C_T1T4_WQ.wav&quot;, &quot;resources/audio/IF/286_IF_C_T1T4_IQ.wav&quot;, &quot;resources/audio/IF/287_IF_C_T1T4_MQ.wav&quot;, &quot;resources/audio/IF/288_IF_C_T1T4_FQ.wav&quot;, &quot;resources/audio/IF/289_IF_C_T2T1_WS.wav&quot;, &quot;resources/audio/IF/290_IF_C_T2T1_IS.wav&quot;, &quot;resources/audio/IF/291_IF_C_T2T1_MS.wav&quot;, &quot;resources/audio/IF/291_IF_C_T2T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/291_IF_C_T2T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/292_IF_C_T2T1_FS.wav&quot;, &quot;resources/audio/IF/293_IF_C_T2T1_WQ.wav&quot;, &quot;resources/audio/IF/294_IF_C_T2T1_IQ.wav&quot;, &quot;resources/audio/IF/295_IF_C_T2T1_MQ.wav&quot;, &quot;resources/audio/IF/296_IF_C_T2T1_FQ.wav&quot;, &quot;resources/audio/IF/297_IF_C_T2T2_WS.wav&quot;, &quot;resources/audio/IF/298_IF_C_T2T2_IS.wav&quot;, &quot;resources/audio/IF/299_IF_C_T2T2_MS.wav&quot;, &quot;resources/audio/IF/299_IF_C_T2T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/299_IF_C_T2T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/300_IF_C_T2T2_FS.wav&quot;, &quot;resources/audio/IF/301_IF_C_T2T2_WQ.wav&quot;, &quot;resources/audio/IF/302_IF_C_T2T2_IQ.wav&quot;, &quot;resources/audio/IF/303_IF_C_T2T2_MQ.wav&quot;, &quot;resources/audio/IF/304_IF_C_T2T2_FQ.wav&quot;, &quot;resources/audio/IF/305_IF_C_T2T3_WS.wav&quot;, &quot;resources/audio/IF/306_IF_C_T2T3_IS.wav&quot;, &quot;resources/audio/IF/307_IF_C_T2T3_MS.wav&quot;, &quot;resources/audio/IF/307_IF_C_T2T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/307_IF_C_T2T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/308_IF_C_T2T3_FS.wav&quot;, &quot;resources/audio/IF/309_IF_C_T2T3_WQ.wav&quot;, &quot;resources/audio/IF/310_IF_C_T2T3_IQ.wav&quot;, &quot;resources/audio/IF/311_IF_C_T2T3_MQ.wav&quot;, &quot;resources/audio/IF/312_IF_C_T2T3_FQ.wav&quot;, &quot;resources/audio/IF/313_IF_C_T2T4_WS.wav&quot;, &quot;resources/audio/IF/314_IF_C_T2T4_IS.wav&quot;, &quot;resources/audio/IF/315_IF_C_T2T4_MS.wav&quot;, &quot;resources/audio/IF/315_IF_C_T2T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/315_IF_C_T2T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/316_IF_C_T2T4_FS.wav&quot;, &quot;resources/audio/IF/317_IF_C_T2T4_WQ.wav&quot;, &quot;resources/audio/IF/318_IF_C_T2T4_IQ.wav&quot;, &quot;resources/audio/IF/319_IF_C_T2T4_MQ.wav&quot;, &quot;resources/audio/IF/320_IF_C_T2T4_FQ.wav&quot;, &quot;resources/audio/IF/321_IF_C_T3T1_WS.wav&quot;, &quot;resources/audio/IF/322_IF_C_T3T1_IS.wav&quot;, &quot;resources/audio/IF/323_IF_C_T3T1_MS.wav&quot;, &quot;resources/audio/IF/323_IF_C_T3T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/323_IF_C_T3T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/324_IF_C_T3T1_FS.wav&quot;, &quot;resources/audio/IF/325_IF_C_T3T1_WQ.wav&quot;, &quot;resources/audio/IF/326_IF_C_T3T1_IQ.wav&quot;, &quot;resources/audio/IF/327_IF_C_T3T1_MQ.wav&quot;, &quot;resources/audio/IF/328_IF_C_T3T1_FQ.wav&quot;, &quot;resources/audio/IF/329_IF_C_T3T2_WS.wav&quot;, &quot;resources/audio/IF/330_IF_C_T3T2_IS.wav&quot;, &quot;resources/audio/IF/331_IF_C_T3T2_MS.wav&quot;, &quot;resources/audio/IF/331_IF_C_T3T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/331_IF_C_T3T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/332_IF_C_T3T2_FS.wav&quot;, &quot;resources/audio/IF/333_IF_C_T3T2_WQ.wav&quot;, &quot;resources/audio/IF/334_IF_C_T3T2_IQ.wav&quot;, &quot;resources/audio/IF/335_IF_C_T3T2_MQ.wav&quot;, &quot;resources/audio/IF/336_IF_C_T3T2_FQ.wav&quot;, &quot;resources/audio/IF/337_IF_C_T3T3_WS.wav&quot;, &quot;resources/audio/IF/338_IF_C_T3T3_IS.wav&quot;, &quot;resources/audio/IF/339_IF_C_T3T3_MS.wav&quot;, &quot;resources/audio/IF/339_IF_C_T3T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/339_IF_C_T3T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/340_IF_C_T3T3_FS.wav&quot;, &quot;resources/audio/IF/341_IF_C_T3T3_WQ.wav&quot;, &quot;resources/audio/IF/342_IF_C_T3T3_IQ.wav&quot;, &quot;resources/audio/IF/343_IF_C_T3T3_MQ.wav&quot;, &quot;resources/audio/IF/344_IF_C_T3T3_FQ.wav&quot;, &quot;resources/audio/IF/345_IF_C_T3T4_WS.wav&quot;, &quot;resources/audio/IF/346_IF_C_T3T4_IS.wav&quot;, &quot;resources/audio/IF/347_IF_C_T3T4_MS.wav&quot;, &quot;resources/audio/IF/347_IF_C_T3T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/347_IF_C_T3T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/348_IF_C_T3T4_FS.wav&quot;, &quot;resources/audio/IF/349_IF_C_T3T4_WQ.wav&quot;, &quot;resources/audio/IF/350_IF_C_T3T4_IQ.wav&quot;, &quot;resources/audio/IF/351_IF_C_T3T4_MQ.wav&quot;, &quot;resources/audio/IF/352_IF_C_T3T4_FQ.wav&quot;, &quot;resources/audio/IF/353_IF_C_T4T1_WS.wav&quot;, &quot;resources/audio/IF/354_IF_C_T4T1_IS.wav&quot;, &quot;resources/audio/IF/355_IF_C_T4T1_MS.wav&quot;, &quot;resources/audio/IF/355_IF_C_T4T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/355_IF_C_T4T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/356_IF_C_T4T1_FS.wav&quot;, &quot;resources/audio/IF/357_IF_C_T4T1_WQ.wav&quot;, &quot;resources/audio/IF/358_IF_C_T4T1_IQ.wav&quot;, &quot;resources/audio/IF/359_IF_C_T4T1_MQ.wav&quot;, &quot;resources/audio/IF/360_IF_C_T4T1_FQ.wav&quot;, &quot;resources/audio/IF/361_IF_C_T4T2_WS.wav&quot;, &quot;resources/audio/IF/362_IF_C_T4T2_IS.wav&quot;, &quot;resources/audio/IF/363_IF_C_T4T2_MS.wav&quot;, &quot;resources/audio/IF/363_IF_C_T4T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/363_IF_C_T4T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/364_IF_C_T4T2_FS.wav&quot;, &quot;resources/audio/IF/365_IF_C_T4T2_WQ.wav&quot;, &quot;resources/audio/IF/366_IF_C_T4T2_IQ.wav&quot;, &quot;resources/audio/IF/367_IF_C_T4T2_MQ.wav&quot;, &quot;resources/audio/IF/368_IF_C_T4T2_FQ.wav&quot;, &quot;resources/audio/IF/369_IF_C_T4T3_WS.wav&quot;, &quot;resources/audio/IF/370_IF_C_T4T3_IS.wav&quot;, &quot;resources/audio/IF/371_IF_C_T4T3_MS.wav&quot;, &quot;resources/audio/IF/371_IF_C_T4T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/371_IF_C_T4T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/372_IF_C_T4T3_FS.wav&quot;, &quot;resources/audio/IF/373_IF_C_T4T3_WQ.wav&quot;, &quot;resources/audio/IF/374_IF_C_T4T3_IQ.wav&quot;, &quot;resources/audio/IF/375_IF_C_T4T3_MQ.wav&quot;, &quot;resources/audio/IF/376_IF_C_T4T3_FQ.wav&quot;, &quot;resources/audio/IF/377_IF_C_T4T4_WS.wav&quot;, &quot;resources/audio/IF/378_IF_C_T4T4_IS.wav&quot;, &quot;resources/audio/IF/379_IF_C_T4T4_MS.wav&quot;, &quot;resources/audio/IF/379_IF_C_T4T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/379_IF_C_T4T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/380_IF_C_T4T4_FS.wav&quot;, &quot;resources/audio/IF/381_IF_C_T4T4_WQ.wav&quot;, &quot;resources/audio/IF/382_IF_C_T4T4_IQ.wav&quot;, &quot;resources/audio/IF/383_IF_C_T4T4_MQ.wav&quot;, &quot;resources/audio/IF/384_IF_C_T4T4_FQ.wav&quot;, &quot;resources/audio/IF/385_IF_D_T1T1_WS.wav&quot;, &quot;resources/audio/IF/386_IF_D_T1T1_IS.wav&quot;, &quot;resources/audio/IF/387_IF_D_T1T1_MS.wav&quot;, &quot;resources/audio/IF/387_IF_D_T1T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/387_IF_D_T1T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/388_IF_D_T1T1_FS.wav&quot;, &quot;resources/audio/IF/389_IF_D_T1T1_WQ.wav&quot;, &quot;resources/audio/IF/390_IF_D_T1T1_IQ.wav&quot;, &quot;resources/audio/IF/391_IF_D_T1T1_MQ.wav&quot;, &quot;resources/audio/IF/392_IF_D_T1T1_FQ.wav&quot;, &quot;resources/audio/IF/393_IF_D_T1T2_WS.wav&quot;, &quot;resources/audio/IF/394_IF_D_T1T2_IS.wav&quot;, &quot;resources/audio/IF/395_IF_D_T1T2_MS.wav&quot;, &quot;resources/audio/IF/395_IF_D_T1T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/395_IF_D_T1T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/396_IF_D_T1T2_FS.wav&quot;, &quot;resources/audio/IF/397_IF_D_T1T2_WQ.wav&quot;, &quot;resources/audio/IF/398_IF_D_T1T2_IQ.wav&quot;, &quot;resources/audio/IF/399_IF_D_T1T2_MQ.wav&quot;, &quot;resources/audio/IF/400_IF_D_T1T2_FQ.wav&quot;, &quot;resources/audio/IF/401_IF_D_T1T3_WS.wav&quot;, &quot;resources/audio/IF/402_IF_D_T1T3_IS.wav&quot;, &quot;resources/audio/IF/403_IF_D_T1T3_MS.wav&quot;, &quot;resources/audio/IF/403_IF_D_T1T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/403_IF_D_T1T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/404_IF_D_T1T3_FS.wav&quot;, &quot;resources/audio/IF/405_IF_D_T1T3_WQ.wav&quot;, &quot;resources/audio/IF/406_IF_D_T1T3_IQ.wav&quot;, &quot;resources/audio/IF/407_IF_D_T1T3_MQ.wav&quot;, &quot;resources/audio/IF/408_IF_D_T1T3_FQ.wav&quot;, &quot;resources/audio/IF/409_IF_D_T1T4_WS.wav&quot;, &quot;resources/audio/IF/410_IF_D_T1T4_IS.wav&quot;, &quot;resources/audio/IF/411_IF_D_T1T4_MS.wav&quot;, &quot;resources/audio/IF/411_IF_D_T1T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/411_IF_D_T1T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/412_IF_D_T1T4_FS.wav&quot;, &quot;resources/audio/IF/413_IF_D_T1T4_WQ.wav&quot;, &quot;resources/audio/IF/414_IF_D_T1T4_IQ.wav&quot;, &quot;resources/audio/IF/415_IF_D_T1T4_MQ.wav&quot;, &quot;resources/audio/IF/416_IF_D_T1T4_FQ.wav&quot;, &quot;resources/audio/IF/417_IF_D_T2T1_WS.wav&quot;, &quot;resources/audio/IF/418_IF_D_T2T1_IS.wav&quot;, &quot;resources/audio/IF/419_IF_D_T2T1_MS.wav&quot;, &quot;resources/audio/IF/419_IF_D_T2T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/419_IF_D_T2T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/420_IF_D_T2T1_FS.wav&quot;, &quot;resources/audio/IF/421_IF_D_T2T1_WQ.wav&quot;, &quot;resources/audio/IF/422_IF_D_T2T1_IQ.wav&quot;, &quot;resources/audio/IF/423_IF_D_T2T1_MQ.wav&quot;, &quot;resources/audio/IF/424_IF_D_T2T1_FQ.wav&quot;, &quot;resources/audio/IF/425_IF_D_T2T2_WS.wav&quot;, &quot;resources/audio/IF/426_IF_D_T2T2_IS.wav&quot;, &quot;resources/audio/IF/427_IF_D_T2T2_MS.wav&quot;, &quot;resources/audio/IF/427_IF_D_T2T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/427_IF_D_T2T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/428_IF_D_T2T2_FS.wav&quot;, &quot;resources/audio/IF/429_IF_D_T2T2_WQ.wav&quot;, &quot;resources/audio/IF/430_IF_D_T2T2_IQ.wav&quot;, &quot;resources/audio/IF/431_IF_D_T2T2_MQ.wav&quot;, &quot;resources/audio/IF/432_IF_D_T2T2_FQ.wav&quot;, &quot;resources/audio/IF/433_IF_D_T2T3_WS.wav&quot;, &quot;resources/audio/IF/434_IF_D_T2T3_IS.wav&quot;, &quot;resources/audio/IF/435_IF_D_T2T3_MS.wav&quot;, &quot;resources/audio/IF/435_IF_D_T2T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/435_IF_D_T2T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/436_IF_D_T2T3_FS.wav&quot;, &quot;resources/audio/IF/437_IF_D_T2T3_WQ.wav&quot;, &quot;resources/audio/IF/438_IF_D_T2T3_IQ.wav&quot;, &quot;resources/audio/IF/439_IF_D_T2T3_MQ.wav&quot;, &quot;resources/audio/IF/440_IF_D_T2T3_FQ.wav&quot;, &quot;resources/audio/IF/441_IF_D_T2T4_WS.wav&quot;, &quot;resources/audio/IF/442_IF_D_T2T4_IS.wav&quot;, &quot;resources/audio/IF/443_IF_D_T2T4_MS.wav&quot;, &quot;resources/audio/IF/443_IF_D_T2T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/443_IF_D_T2T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/444_IF_D_T2T4_FS.wav&quot;, &quot;resources/audio/IF/445_IF_D_T2T4_WQ.wav&quot;, &quot;resources/audio/IF/446_IF_D_T2T4_IQ.wav&quot;, &quot;resources/audio/IF/447_IF_D_T2T4_MQ.wav&quot;, &quot;resources/audio/IF/448_IF_D_T2T4_FQ.wav&quot;, &quot;resources/audio/IF/449_IF_D_T3T1_WS.wav&quot;, &quot;resources/audio/IF/450_IF_D_T3T1_IS.wav&quot;, &quot;resources/audio/IF/451_IF_D_T3T1_MS.wav&quot;, &quot;resources/audio/IF/451_IF_D_T3T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/451_IF_D_T3T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/452_IF_D_T3T1_FS.wav&quot;, &quot;resources/audio/IF/453_IF_D_T3T1_WQ.wav&quot;, &quot;resources/audio/IF/454_IF_D_T3T1_IQ.wav&quot;, &quot;resources/audio/IF/455_IF_D_T3T1_MQ.wav&quot;, &quot;resources/audio/IF/456_IF_D_T3T1_FQ.wav&quot;, &quot;resources/audio/IF/457_IF_D_T3T2_WS.wav&quot;, &quot;resources/audio/IF/458_IF_D_T3T2_IS.wav&quot;, &quot;resources/audio/IF/459_IF_D_T3T2_MS.wav&quot;, &quot;resources/audio/IF/459_IF_D_T3T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/459_IF_D_T3T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/460_IF_D_T3T2_FS.wav&quot;, &quot;resources/audio/IF/461_IF_D_T3T2_WQ.wav&quot;, &quot;resources/audio/IF/462_IF_D_T3T2_IQ.wav&quot;, &quot;resources/audio/IF/463_IF_D_T3T2_MQ.wav&quot;, &quot;resources/audio/IF/464_IF_D_T3T2_FQ.wav&quot;, &quot;resources/audio/IF/465_IF_D_T3T3_WS.wav&quot;, &quot;resources/audio/IF/466_IF_D_T3T3_IS.wav&quot;, &quot;resources/audio/IF/467_IF_D_T3T3_MS.wav&quot;, &quot;resources/audio/IF/467_IF_D_T3T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/467_IF_D_T3T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/468_IF_D_T3T3_FS.wav&quot;, &quot;resources/audio/IF/469_IF_D_T3T3_WQ.wav&quot;, &quot;resources/audio/IF/470_IF_D_T3T3_IQ.wav&quot;, &quot;resources/audio/IF/471_IF_D_T3T3_MQ.wav&quot;, &quot;resources/audio/IF/472_IF_D_T3T3_FQ.wav&quot;, &quot;resources/audio/IF/473_IF_D_T3T4_WS.wav&quot;, &quot;resources/audio/IF/474_IF_D_T3T4_IS.wav&quot;, &quot;resources/audio/IF/475_IF_D_T3T4_MS.wav&quot;, &quot;resources/audio/IF/475_IF_D_T3T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/475_IF_D_T3T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/476_IF_D_T3T4_FS.wav&quot;, &quot;resources/audio/IF/477_IF_D_T3T4_WQ.wav&quot;, &quot;resources/audio/IF/478_IF_D_T3T4_IQ.wav&quot;, &quot;resources/audio/IF/479_IF_D_T3T4_MQ.wav&quot;, &quot;resources/audio/IF/480_IF_D_T3T4_FQ.wav&quot;, &quot;resources/audio/IF/481_IF_D_T4T1_WS.wav&quot;, &quot;resources/audio/IF/482_IF_D_T4T1_IS.wav&quot;, &quot;resources/audio/IF/483_IF_D_T4T1_MS.wav&quot;, &quot;resources/audio/IF/483_IF_D_T4T1_MS_noExp.wav&quot;, &quot;resources/audio/IF/483_IF_D_T4T1_MS_noPFC.wav&quot;, &quot;resources/audio/IF/484_IF_D_T4T1_FS.wav&quot;, &quot;resources/audio/IF/485_IF_D_T4T1_WQ.wav&quot;, &quot;resources/audio/IF/486_IF_D_T4T1_IQ.wav&quot;, &quot;resources/audio/IF/487_IF_D_T4T1_MQ.wav&quot;, &quot;resources/audio/IF/488_IF_D_T4T1_FQ.wav&quot;, &quot;resources/audio/IF/489_IF_D_T4T2_WS.wav&quot;, &quot;resources/audio/IF/490_IF_D_T4T2_IS.wav&quot;, &quot;resources/audio/IF/491_IF_D_T4T2_MS.wav&quot;, &quot;resources/audio/IF/491_IF_D_T4T2_MS_noExp.wav&quot;, &quot;resources/audio/IF/491_IF_D_T4T2_MS_noPFC.wav&quot;, &quot;resources/audio/IF/492_IF_D_T4T2_FS.wav&quot;, &quot;resources/audio/IF/493_IF_D_T4T2_WQ.wav&quot;, &quot;resources/audio/IF/494_IF_D_T4T2_IQ.wav&quot;, &quot;resources/audio/IF/495_IF_D_T4T2_MQ.wav&quot;, &quot;resources/audio/IF/496_IF_D_T4T2_FQ.wav&quot;, &quot;resources/audio/IF/497_IF_D_T4T3_WS.wav&quot;, &quot;resources/audio/IF/498_IF_D_T4T3_IS.wav&quot;, &quot;resources/audio/IF/499_IF_D_T4T3_MS.wav&quot;, &quot;resources/audio/IF/499_IF_D_T4T3_MS_noExp.wav&quot;, &quot;resources/audio/IF/499_IF_D_T4T3_MS_noPFC.wav&quot;, &quot;resources/audio/IF/500_IF_D_T4T3_FS.wav&quot;, &quot;resources/audio/IF/501_IF_D_T4T3_WQ.wav&quot;, &quot;resources/audio/IF/502_IF_D_T4T3_IQ.wav&quot;, &quot;resources/audio/IF/503_IF_D_T4T3_MQ.wav&quot;, &quot;resources/audio/IF/504_IF_D_T4T3_FQ.wav&quot;, &quot;resources/audio/IF/505_IF_D_T4T4_WS.wav&quot;, &quot;resources/audio/IF/506_IF_D_T4T4_IS.wav&quot;, &quot;resources/audio/IF/507_IF_D_T4T4_MS.wav&quot;, &quot;resources/audio/IF/507_IF_D_T4T4_MS_noExp.wav&quot;, &quot;resources/audio/IF/507_IF_D_T4T4_MS_noPFC.wav&quot;, &quot;resources/audio/IF/508_IF_D_T4T4_FS.wav&quot;, &quot;resources/audio/IF/509_IF_D_T4T4_WQ.wav&quot;, &quot;resources/audio/IF/510_IF_D_T4T4_IQ.wav&quot;, &quot;resources/audio/IF/511_IF_D_T4T4_MQ.wav&quot;, &quot;resources/audio/IF/512_IF_D_T4T4_FQ.wav&quot;, &quot;resources/img/instruction_focus.png&quot;, &quot;resources/img/resp_A_T1T1.png&quot;, &quot;resources/img/resp_A_T1T2.png&quot;, &quot;resources/img/resp_A_T1T3.png&quot;, &quot;resources/img/resp_A_T1T4.png&quot;, &quot;resources/img/resp_A_T2T1.png&quot;, &quot;resources/img/resp_A_T2T2.png&quot;, &quot;resources/img/resp_A_T2T3.png&quot;, &quot;resources/img/resp_A_T2T4.png&quot;, &quot;resources/img/resp_A_T3T1.png&quot;, &quot;resources/img/resp_A_T3T2.png&quot;, &quot;resources/img/resp_A_T3T3.png&quot;, &quot;resources/img/resp_A_T3T4.png&quot;, &quot;resources/img/resp_A_T4T1.png&quot;, &quot;resources/img/resp_A_T4T2.png&quot;, &quot;resources/img/resp_A_T4T3.png&quot;, &quot;resources/img/resp_A_T4T4.png&quot;, &quot;resources/img/resp_B_T1T1.png&quot;, &quot;resources/img/resp_B_T1T2.png&quot;, &quot;resources/img/resp_B_T1T3.png&quot;, &quot;resources/img/resp_B_T1T4.png&quot;, &quot;resources/img/resp_B_T2T1.png&quot;, &quot;resources/img/resp_B_T2T2.png&quot;, &quot;resources/img/resp_B_T2T3.png&quot;, &quot;resources/img/resp_B_T2T4.png&quot;, &quot;resources/img/resp_B_T3T1.png&quot;, &quot;resources/img/resp_B_T3T2.png&quot;, &quot;resources/img/resp_B_T3T3.png&quot;, &quot;resources/img/resp_B_T3T4.png&quot;, &quot;resources/img/resp_B_T4T1.png&quot;, &quot;resources/img/resp_B_T4T2.png&quot;, &quot;resources/img/resp_B_T4T3.png&quot;, &quot;resources/img/resp_B_T4T4.png&quot;, &quot;resources/img/resp_C_T1T1.png&quot;, &quot;resources/img/resp_C_T1T2.png&quot;, &quot;resources/img/resp_C_T1T3.png&quot;, &quot;resources/img/resp_C_T1T4.png&quot;, &quot;resources/img/resp_C_T2T1.png&quot;, &quot;resources/img/resp_C_T2T2.png&quot;, &quot;resources/img/resp_C_T2T3.png&quot;, &quot;resources/img/resp_C_T2T4.png&quot;, &quot;resources/img/resp_C_T3T1.png&quot;, &quot;resources/img/resp_C_T3T2.png&quot;, &quot;resources/img/resp_C_T3T3.png&quot;, &quot;resources/img/resp_C_T3T4.png&quot;, &quot;resources/img/resp_C_T4T1.png&quot;, &quot;resources/img/resp_C_T4T2.png&quot;, &quot;resources/img/resp_C_T4T3.png&quot;, &quot;resources/img/resp_C_T4T4.png&quot;, &quot;resources/img/resp_D_T1T1.png&quot;, &quot;resources/img/resp_D_T1T2.png&quot;, &quot;resources/img/resp_D_T1T3.png&quot;, &quot;resources/img/resp_D_T1T4.png&quot;, &quot;resources/img/resp_D_T2T1.png&quot;, &quot;resources/img/resp_D_T2T2.png&quot;, &quot;resources/img/resp_D_T2T3.png&quot;, &quot;resources/img/resp_D_T2T4.png&quot;, &quot;resources/img/resp_D_T3T1.png&quot;, &quot;resources/img/resp_D_T3T2.png&quot;, &quot;resources/img/resp_D_T3T3.png&quot;, &quot;resources/img/resp_D_T3T4.png&quot;, &quot;resources/img/resp_D_T4T1.png&quot;, &quot;resources/img/resp_D_T4T2.png&quot;, &quot;resources/img/resp_D_T4T3.png&quot;, &quot;resources/img/resp_D_T4T4.png&quot;, &quot;resources/img/resp_S1_T3T1.png&quot;, &quot;resources/img/resp_S2_T2T2.png&quot;, &quot;resources/img/resp_S3_T1T2.png&quot;, &quot;resources/img/resp_S4_T1T2.png&quot;, &quot;resources/img/resp_S5_T3T1.png&quot;, &quot;resources/img/resp_S6_T1T4.png&quot;, &quot;resources/img/resp_S7_T1T3.png&quot;, &quot;resources/img/resp_S8_T4T1.png&quot;]" valType="list" updates="None" name="Resources" />
+    <Param val="True" valType="bool" updates="None" name="Save csv file" />
+    <Param val="False" valType="bool" updates="None" name="Save excel file" />
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file" />
+    <Param val="False" valType="bool" updates="None" name="Save log file" />
+    <Param val="False" valType="bool" updates="None" name="Save psydat file" />
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file" />
+    <Param val="1" valType="num" updates="None" name="Screen" />
+    <Param val="True" valType="bool" updates="None" name="Show info dlg" />
+    <Param val="False" valType="bool" updates="None" name="Show mouse" />
+    <Param val="height" valType="str" updates="None" name="Units" />
+    <Param val="" valType="str" updates="None" name="Use version" />
+    <Param val="[1920, 1080]" valType="code" updates="None" name="Window size (pixels)" />
+    <Param val="none" valType="str" updates="None" name="backgroundFit" />
+    <Param val="" valType="str" updates="None" name="backgroundImg" />
+    <Param val="avg" valType="str" updates="None" name="blendMode" />
+    <Param val="float" valType="str" updates="None" name="clockFormat" />
+    <Param val="{'thisRow.t': 'priority.CRITICAL', 'expName': 'priority.LOW'}" valType="dict" updates="None" name="colPriority" />
+    <Param val="$[1,1,1]" valType="color" updates="None" name="color" />
+    <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+    <Param val="warning" valType="code" updates="None" name="consoleLoggingLevel" />
+    <Param val="focus_judgment" valType="str" updates="None" name="expName" />
+    <Param val="" valType="str" updates="None" name="expVersion" />
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML" />
+    <Param val="None" valType="str" updates="None" name="eyetracker" />
+    <Param val="" valType="code" updates="None" name="frameRate" />
+    <Param val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" name="frameRateMsg" />
+    <Param val="PsychToolbox" valType="str" updates="None" name="keyboardBackend" />
+    <Param val="info" valType="code" updates="None" name="logging level" />
+    <Param val="True" valType="bool" updates="None" name="measureFrameRate" />
+    <Param val="MIDDLE_BUTTON" valType="list" updates="None" name="mgBlink" />
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove" />
+    <Param val="0.5" valType="num" updates="None" name="mgSaccade" />
+    <Param val="0" valType="code" updates="None" name="runMode" />
+    <Param val="False" valType="bool" updates="None" name="rush" />
+    <Param val="time" valType="str" updates="None" name="sortColumns" />
+    <Param val="pyglet" valType="str" updates="None" name="winBackend" />
+  </Settings>
+  <Routines>
+    <Routine name="intro">
+      <RoutineSettingsComponent name="intro" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="intro" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <ImageComponent name="img_instr" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="instructionImg" valType="code" updates="constant" name="image" />
+        <Param val="linear" valType="str" updates="constant" name="interpolate" />
+        <Param val="" valType="str" updates="constant" name="mask" />
+        <Param val="img_instr" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="code" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.777778, 1.000000)" valType="code" updates="constant" name="size" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="10.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="128" valType="num" updates="constant" name="texture resolution" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </ImageComponent>
+      <KeyboardComponent name="key_intro" plugin="None">
+        <Param val="'return','space','num_enter'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_intro" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="first key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <CodeComponent name="code_setup" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment" />
+        <Param val="var fbText, breakText, myVer, pracDone, nrep, instructionImg, resp, respKey, ansKey, acc, fbHead, ansWord, showBreak, k, MAP;" valType="extendedCode" updates="constant" name="Before JS Experiment" />
+        <Param val="pid = ''.join(ch for ch in str(expInfo['participant']) if ch.isdigit())&amp;#10;forced = str(expInfo.get('listNo', '')).strip()&amp;#10;if forced in ('1', '2', '3', '4'):&amp;#10;    myVer = int(forced)&amp;#10;elif pid:&amp;#10;    myVer = (int(pid) - 1) % 4 + 1&amp;#10;else:&amp;#10;    myVer = 1&amp;#10;instructionImg = 'resources/img/instruction_focus.png'&amp;#10;pracDone = 0&amp;#10;nrep = [0, 0, 0, 0]&amp;#10;nrep[myVer - 1] = 1&amp;#10;expInfo['myVer'] = myVer&amp;#10;os.makedirs(os.path.join(_thisDir, 'data'), exist_ok=True)&amp;#10;fbText = u''&amp;#10;breakText = u''&amp;#10;" valType="extendedCode" updates="constant" name="Begin Experiment" />
+        <Param val="pid = String(expInfo['participant']).replace(/[^0-9]/g, '');&amp;#10;forced = String(expInfo['listNo'] || '').trim();&amp;#10;if (['1', '2', '3', '4'].indexOf(forced) &gt;= 0) {&amp;#10;    myVer = Number(forced);&amp;#10;} else if (pid) {&amp;#10;    myVer = ((Number(pid) - 1) % 4) + 1;&amp;#10;} else {&amp;#10;    myVer = 1;&amp;#10;}&amp;#10;instructionImg = 'resources/img/instruction_focus.png';&amp;#10;pracDone = 0;&amp;#10;nrep = [0, 0, 0, 0];&amp;#10;nrep[myVer - 1] = 1;&amp;#10;expInfo['myVer'] = myVer;&amp;#10;fbText = '';&amp;#10;breakText = '';" valType="extendedCode" updates="constant" name="Begin JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine" />
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="code_setup" valType="code" updates="None" name="name" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="beep_p">
+      <RoutineSettingsComponent name="beep_p" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="beep_p" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="pracDone" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.1" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <SoundComponent name="snd_beep_p" plugin="None">
+        <Param val="" valType="device" updates="None" name="deviceLabel" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="hamming" />
+        <Param val="snd_beep_p" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="resources/Beep.wav" valType="str" updates="constant" name="sound" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.1" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="1" valType="num" updates="constant" name="volume" />
+      </SoundComponent>
+    </Routine>
+    <Routine name="beep_e">
+      <RoutineSettingsComponent name="beep_e" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="beep_e" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.1" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <SoundComponent name="snd_beep_e" plugin="None">
+        <Param val="" valType="device" updates="None" name="deviceLabel" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="hamming" />
+        <Param val="snd_beep_e" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="resources/Beep.wav" valType="str" updates="constant" name="sound" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.1" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="1" valType="num" updates="constant" name="volume" />
+      </SoundComponent>
+    </Routine>
+    <Routine name="prac_trial">
+      <RoutineSettingsComponent name="prac_trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="prac_trial" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="pracDone" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <SoundComponent name="snd_prac" plugin="None">
+        <Param val="" valType="device" updates="None" name="deviceLabel" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="hamming" />
+        <Param val="snd_prac" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="audioPath" valType="code" updates="set every repeat" name="sound" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="StiDuration/1000.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="1" valType="num" updates="constant" name="volume" />
+      </SoundComponent>
+      <TextComponent name="fix_prac" plugin="None">
+        <Param val="black" valType="str" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Microsoft YaHei" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.06" valType="code" updates="constant" name="letterHeight" />
+        <Param val="fix_prac" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="StiDuration/1000.0 + 0.3" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.5" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="+" valType="str" updates="constant" name="text" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+      <ImageComponent name="marks_prac" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="'resources/img/' + RespImg" valType="code" updates="set every repeat" name="image" />
+        <Param val="linear" valType="str" updates="constant" name="interpolate" />
+        <Param val="" valType="str" updates="constant" name="mask" />
+        <Param val="marks_prac" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="code" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.777778, 1.000000)" valType="code" updates="constant" name="size" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="StiDuration/1000.0 + 0.8" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="3.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="128" valType="num" updates="constant" name="texture resolution" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </ImageComponent>
+      <KeyboardComponent name="key_prac" plugin="None">
+        <Param val="'1','2','3','4','num_1','num_2','num_3','num_4'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_prac" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="StiDuration/1000.0 + 0.8" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="3.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="first key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <CodeComponent name="code_prac_resp" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine" />
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment" />
+        <Param val="k = (key_prac.keys &amp;&amp; key_prac.keys.length) ? String(key_prac.keys[0]) : '';&amp;#10;MAP = {'num_1': '1', 'num_2': '2', 'num_3': '3', 'num_4': '4'};&amp;#10;resp = (MAP[k] !== undefined) ? MAP[k] : k;&amp;#10;ansKey = Number(CorrectKey);&amp;#10;acc = (resp === String(ansKey)) ? 1 : 0;&amp;#10;psychoJS.experiment.addData('resp', resp);&amp;#10;psychoJS.experiment.addData('respKey', k);&amp;#10;psychoJS.experiment.addData('ansKey', ansKey);&amp;#10;psychoJS.experiment.addData('acc', acc);&amp;#10;psychoJS.experiment.addData('Ver', myVer);&amp;#10;psychoJS.experiment.addData('phase', 'practice');&amp;#10;psychoJS.experiment.addData('rt', (key_prac.keys &amp;&amp; key_prac.keys.length) ? key_prac.rt : '');" valType="extendedCode" updates="constant" name="End JS Routine" />
+        <Param val="k = str(key_prac.keys[0]) if key_prac.keys else ''&amp;#10;MAP = {'num_1': '1', 'num_2': '2', 'num_3': '3', 'num_4': '4'}.get(k, k)&amp;#10;ansKey = int(CorrectKey)&amp;#10;acc = 1 if resp == str(ansKey) else 0&amp;#10;thisExp.addData('resp', resp)&amp;#10;thisExp.addData('respKey', k)&amp;#10;thisExp.addData('ansKey', ansKey)&amp;#10;thisExp.addData('acc', acc)&amp;#10;thisExp.addData('Ver', myVer)&amp;#10;thisExp.addData('rt', key_prac.rt if key_prac.keys else '')" valType="extendedCode" updates="constant" name="End Routine" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="code_prac_resp" valType="code" updates="None" name="name" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="prac_fb">
+      <RoutineSettingsComponent name="prac_fb" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="prac_fb" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="pracDone" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <CodeComponent name="code_fb" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment" />
+        <Param val="if (acc === 1) {&amp;#10;    fbText = '正确';&amp;#10;} else {&amp;#10;    if (Number(CorrectKey) === 1) {&amp;#10;        ansWord = Subj;&amp;#10;    } else if (Number(CorrectKey) === 2) {&amp;#10;        ansWord = Verb;&amp;#10;    } else if (Number(CorrectKey) === 3) {&amp;#10;        ansWord = Obj;&amp;#10;    } else {&amp;#10;        ansWord = '整句';&amp;#10;    }&amp;#10;    fbHead = resp ? '错误' : '未作答';&amp;#10;    fbText = fbHead + '，正确答案是' + String(ansWord);&amp;#10;}" valType="extendedCode" updates="constant" name="Begin JS Routine" />
+        <Param val="if acc == 1:&amp;#10;    fbText = u'正确'&amp;#10;else:&amp;#10;    if int(CorrectKey) == 1:&amp;#10;        ansWord = Subj&amp;#10;    elif int(CorrectKey) == 2:&amp;#10;        ansWord = Verb&amp;#10;    elif int(CorrectKey) == 3:&amp;#10;        ansWord = Obj&amp;#10;    else:&amp;#10;        ansWord = u'整句'&amp;#10;    fbHead = u'错误' if resp else u'未作答'&amp;#10;    fbText = fbHead + u'，正确答案是' + str(ansWord)" valType="extendedCode" updates="constant" name="Begin Routine" />
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="code_fb" valType="code" updates="None" name="name" />
+      </CodeComponent>
+      <TextComponent name="fb_text" plugin="None">
+        <Param val="black" valType="str" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Microsoft YaHei" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.055" valType="code" updates="constant" name="letterHeight" />
+        <Param val="fb_text" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="2.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="fbText" valType="code" updates="constant" name="text" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+    </Routine>
+    <Routine name="iti">
+      <RoutineSettingsComponent name="iti" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="iti" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.65" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+    </Routine>
+    <Routine name="pracend">
+      <RoutineSettingsComponent name="pracend" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="pracend" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="pracDone" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <ImageComponent name="img_pracend" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="resources/5_Pra_end.png" valType="str" updates="constant" name="image" />
+        <Param val="linear" valType="str" updates="constant" name="interpolate" />
+        <Param val="" valType="str" updates="constant" name="mask" />
+        <Param val="img_pracend" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="code" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.777778, 1.000000)" valType="code" updates="constant" name="size" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="10.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="128" valType="num" updates="constant" name="texture resolution" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </ImageComponent>
+      <KeyboardComponent name="key_pracend" plugin="None">
+        <Param val="'1','2','num_1','num_2'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_pracend" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="first key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <CodeComponent name="code_pracend" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine" />
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment" />
+        <Param val="k = (key_pracend.keys &amp;&amp; key_pracend.keys.length) ? String(key_pracend.keys[0]) : '';&amp;#10;pracDone = (String(k) === '1' || String(k) === 'num_1') ? 1 : 0;&amp;#10;psychoJS.experiment.addData('phase', 'practice_end');&amp;#10;psychoJS.experiment.addData('pracDone', pracDone);" valType="extendedCode" updates="constant" name="End JS Routine" />
+        <Param val="k = key_pracend.keys[0] if key_pracend.keys else ''&amp;#10;pracDone = 1 if str(k) in ('1', 'num_1') else 0&amp;#10;thisExp.addData('phase', 'practice_end')&amp;#10;thisExp.addData('pracDone', pracDone)" valType="extendedCode" updates="constant" name="End Routine" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="code_pracend" valType="code" updates="None" name="name" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="exp_intro">
+      <RoutineSettingsComponent name="exp_intro" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="exp_intro" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <ImageComponent name="img_expintro" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="resources/6_Exp.png" valType="str" updates="constant" name="image" />
+        <Param val="linear" valType="str" updates="constant" name="interpolate" />
+        <Param val="" valType="str" updates="constant" name="mask" />
+        <Param val="img_expintro" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="code" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.777778, 1.000000)" valType="code" updates="constant" name="size" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="10.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="128" valType="num" updates="constant" name="texture resolution" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </ImageComponent>
+      <KeyboardComponent name="key_expintro" plugin="None">
+        <Param val="'space','return'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_expintro" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="first key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="beep_exp">
+      <RoutineSettingsComponent name="beep_exp" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="beep_exp" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <SoundComponent name="snd_beep_exp" plugin="None">
+        <Param val="" valType="device" updates="None" name="deviceLabel" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="hamming" />
+        <Param val="snd_beep_exp" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="resources/Beep.wav" valType="str" updates="constant" name="sound" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.6" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="1" valType="num" updates="constant" name="volume" />
+      </SoundComponent>
+    </Routine>
+    <Routine name="exp_trial">
+      <RoutineSettingsComponent name="exp_trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="exp_trial" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <SoundComponent name="snd_exp" plugin="None">
+        <Param val="" valType="device" updates="None" name="deviceLabel" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="hamming" />
+        <Param val="snd_exp" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="audioPath" valType="code" updates="set every repeat" name="sound" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="StiDuration/1000.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="1" valType="num" updates="constant" name="volume" />
+      </SoundComponent>
+      <TextComponent name="fix_exp" plugin="None">
+        <Param val="black" valType="str" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Microsoft YaHei" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.06" valType="code" updates="constant" name="letterHeight" />
+        <Param val="fix_exp" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="StiDuration/1000.0 + 0.3" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.5" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="+" valType="str" updates="constant" name="text" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+      <ImageComponent name="marks_exp" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="'resources/img/' + RespImg" valType="code" updates="set every repeat" name="image" />
+        <Param val="linear" valType="str" updates="constant" name="interpolate" />
+        <Param val="" valType="str" updates="constant" name="mask" />
+        <Param val="marks_exp" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="code" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.777778, 1.000000)" valType="code" updates="constant" name="size" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="StiDuration/1000.0 + 0.8" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="3.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="128" valType="num" updates="constant" name="texture resolution" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </ImageComponent>
+      <KeyboardComponent name="key_iden" plugin="None">
+        <Param val="'1','2','3','4','num_1','num_2','num_3','num_4'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_iden" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="StiDuration/1000.0 + 0.8" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="3.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="first key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <CodeComponent name="code_exp" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine" />
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment" />
+        <Param val="k = (key_iden.keys &amp;&amp; key_iden.keys.length) ? String(key_iden.keys[0]) : '';&amp;#10;MAP = {'num_1': '1', 'num_2': '2', 'num_3': '3', 'num_4': '4'};&amp;#10;resp = (MAP[k] !== undefined) ? MAP[k] : k;&amp;#10;ansKey = Number(CorrectKey);&amp;#10;acc = (resp === String(ansKey)) ? 1 : 0;&amp;#10;psychoJS.experiment.addData('ansKey', ansKey);&amp;#10;psychoJS.experiment.addData('Ver', myVer);&amp;#10;psychoJS.experiment.addData('resp', resp);&amp;#10;psychoJS.experiment.addData('respKey', k);&amp;#10;psychoJS.experiment.addData('acc', acc);&amp;#10;psychoJS.experiment.addData('phase', 'exp');&amp;#10;psychoJS.experiment.addData('rt', (key_iden.keys &amp;&amp; key_iden.keys.length) ? key_iden.rt : '');&amp;#10;showBreak = (Number(Trialcount) % 128 === 0) &amp;&amp; (Number(Trialcount) &lt;= 512);" valType="extendedCode" updates="constant" name="End JS Routine" />
+        <Param val="k = str(key_iden.keys[0]) if key_iden.keys else ''&amp;#10;MAP = {'num_1': '1', 'num_2': '2', 'num_3': '3', 'num_4': '4'}.get(k, k)&amp;#10;ansKey = int(CorrectKey)&amp;#10;acc = 1 if resp == str(ansKey) else 0&amp;#10;thisExp.addData('ansKey', ansKey)&amp;#10;thisExp.addData('Ver', myVer)&amp;#10;thisExp.addData('resp', resp)&amp;#10;thisExp.addData('respKey', k)&amp;#10;thisExp.addData('acc', acc)&amp;#10;thisExp.addData('rt', key_iden.rt if key_iden.keys else '')&amp;#10;showBreak = (int(Trialcount) % 128 == 0) and (int(Trialcount) &lt;= 512)" valType="extendedCode" updates="constant" name="End Routine" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="code_exp" valType="code" updates="None" name="name" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="break_screen">
+      <RoutineSettingsComponent name="break_screen" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="break_screen" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="not showBreak" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <ImageComponent name="img_break" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="resources/7_break.png" valType="str" updates="constant" name="image" />
+        <Param val="linear" valType="str" updates="constant" name="interpolate" />
+        <Param val="" valType="str" updates="constant" name="mask" />
+        <Param val="img_break" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="code" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.777778, 1.000000)" valType="code" updates="constant" name="size" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="10.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="128" valType="num" updates="constant" name="texture resolution" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </ImageComponent>
+      <CodeComponent name="code_break" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment" />
+        <Param val="breakText = '第 ' + String(Math.floor(Number(Trialcount) / 128)) + ' / 5 部分结束';" valType="extendedCode" updates="constant" name="Begin JS Routine" />
+        <Param val="breakText = u'第 ' + str(int(Trialcount) // 128) + u' / 5 部分结束'" valType="extendedCode" updates="constant" name="Begin Routine" />
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="code_break" valType="code" updates="None" name="name" />
+      </CodeComponent>
+      <TextComponent name="txt_part" plugin="None">
+        <Param val="black" valType="str" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Microsoft YaHei" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.032" valType="code" updates="constant" name="letterHeight" />
+        <Param val="txt_part" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="10.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="breakText" valType="code" updates="constant" name="text" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+      <KeyboardComponent name="key_break" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_break" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="first key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="beep_break">
+      <RoutineSettingsComponent name="beep_break" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="beep_break" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="not showBreak" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <SoundComponent name="snd_beepbrk" plugin="None">
+        <Param val="" valType="device" updates="None" name="deviceLabel" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="hamming" />
+        <Param val="snd_beepbrk" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="resources/Beep.wav" valType="str" updates="constant" name="sound" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="0.6" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="1" valType="num" updates="constant" name="volume" />
+      </SoundComponent>
+    </Routine>
+    <Routine name="end_screen">
+      <RoutineSettingsComponent name="end_screen" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="end_screen" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <ImageComponent name="img_end" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="resources/8_end.png" valType="str" updates="constant" name="image" />
+        <Param val="linear" valType="str" updates="constant" name="interpolate" />
+        <Param val="" valType="str" updates="constant" name="mask" />
+        <Param val="img_end" valType="code" updates="None" name="name" />
+        <Param val="1" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="code" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.777778, 1.000000)" valType="code" updates="constant" name="size" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="10.0" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="128" valType="num" updates="constant" name="texture resolution" />
+        <Param val="height" valType="str" updates="constant" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </ImageComponent>
+      <KeyboardComponent name="key_end" plugin="None">
+        <Param val="'space','escape'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_end" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="constant" name="startType" />
+        <Param val="0.0" valType="code" updates="constant" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="constant" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="first key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="intro" />
+    <LoopInitiator loopType="TrialHandler" name="pracLoop">
+      <Param name="Selected rows" updates="None" val="" valType="code" />
+      <Param name="conditions" updates="None" val="[]" valType="str" />
+      <Param name="conditionsFile" updates="constant" val="resources/practice_trials.csv" valType="str" />
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code" />
+      <Param name="isTrials" updates="constant" val="True" valType="bool" />
+      <Param name="loopType" updates="constant" val="random" valType="str" />
+      <Param name="nReps" updates="constant" val="1" valType="code" />
+      <Param name="name" updates="None" val="pracLoop" valType="code" />
+      <Param name="random seed" updates="None" val="" valType="code" />
+    </LoopInitiator>
+    <Routine name="beep_p" />
+    <Routine name="prac_trial" />
+    <Routine name="prac_fb" />
+    <Routine name="pracend" />
+    <LoopTerminator name="pracLoop" />
+    <Routine name="exp_intro" />
+    <LoopInitiator loopType="TrialHandler" name="expLoop1">
+      <Param name="Selected rows" updates="None" val="" valType="code" />
+      <Param name="conditions" updates="None" val="[]" valType="str" />
+      <Param name="conditionsFile" updates="constant" val="resources/list1.csv" valType="str" />
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code" />
+      <Param name="isTrials" updates="constant" val="True" valType="bool" />
+      <Param name="loopType" updates="constant" val="sequential" valType="str" />
+      <Param name="nReps" updates="constant" val="nrep[0]" valType="code" />
+      <Param name="name" updates="None" val="expLoop1" valType="code" />
+      <Param name="random seed" updates="None" val="" valType="code" />
+    </LoopInitiator>
+    <Routine name="beep_e" />
+    <Routine name="exp_trial" />
+    <Routine name="iti" />
+    <Routine name="break_screen" />
+    <LoopTerminator name="expLoop1" />
+    <LoopInitiator loopType="TrialHandler" name="expLoop2">
+      <Param name="Selected rows" updates="None" val="" valType="code" />
+      <Param name="conditions" updates="None" val="[]" valType="str" />
+      <Param name="conditionsFile" updates="constant" val="resources/list2.csv" valType="str" />
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code" />
+      <Param name="isTrials" updates="constant" val="True" valType="bool" />
+      <Param name="loopType" updates="constant" val="sequential" valType="str" />
+      <Param name="nReps" updates="constant" val="nrep[1]" valType="code" />
+      <Param name="name" updates="None" val="expLoop2" valType="code" />
+      <Param name="random seed" updates="None" val="" valType="code" />
+    </LoopInitiator>
+    <Routine name="beep_e" />
+    <Routine name="exp_trial" />
+    <Routine name="iti" />
+    <Routine name="break_screen" />
+    <LoopTerminator name="expLoop2" />
+    <LoopInitiator loopType="TrialHandler" name="expLoop3">
+      <Param name="Selected rows" updates="None" val="" valType="code" />
+      <Param name="conditions" updates="None" val="[]" valType="str" />
+      <Param name="conditionsFile" updates="constant" val="resources/list3.csv" valType="str" />
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code" />
+      <Param name="isTrials" updates="constant" val="True" valType="bool" />
+      <Param name="loopType" updates="constant" val="sequential" valType="str" />
+      <Param name="nReps" updates="constant" val="nrep[2]" valType="code" />
+      <Param name="name" updates="None" val="expLoop3" valType="code" />
+      <Param name="random seed" updates="None" val="" valType="code" />
+    </LoopInitiator>
+    <Routine name="beep_e" />
+    <Routine name="exp_trial" />
+    <Routine name="iti" />
+    <Routine name="break_screen" />
+    <LoopTerminator name="expLoop3" />
+    <LoopInitiator loopType="TrialHandler" name="expLoop4">
+      <Param name="Selected rows" updates="None" val="" valType="code" />
+      <Param name="conditions" updates="None" val="[]" valType="str" />
+      <Param name="conditionsFile" updates="constant" val="resources/list4.csv" valType="str" />
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code" />
+      <Param name="isTrials" updates="constant" val="True" valType="bool" />
+      <Param name="loopType" updates="constant" val="sequential" valType="str" />
+      <Param name="nReps" updates="constant" val="nrep[3]" valType="code" />
+      <Param name="name" updates="None" val="expLoop4" valType="code" />
+      <Param name="random seed" updates="None" val="" valType="code" />
+    </LoopInitiator>
+    <Routine name="beep_e" />
+    <Routine name="exp_trial" />
+    <Routine name="iti" />
+    <Routine name="break_screen" />
+    <LoopTerminator name="expLoop4" />
+    <Routine name="end_screen" />
+  </Flow>
+</PsychoPy2experiment>
